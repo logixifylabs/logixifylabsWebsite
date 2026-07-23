@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow" />
     <title>Logixify Lab — Premium Software Development Agency</title>
-    <meta name="description" content="Build innovative software products with Logixify Lab. Web, mobile, AI, and enterprise solutions by expert developers." />
-    <meta name="keywords" content="software development, web development, mobile apps, AI solutions, UI/UX design, SaaS, cloud architecture" />
+    <meta name="description"
+        content="Build innovative software products with Logixify Lab. Web, mobile, AI, and enterprise solutions by expert developers." />
+    <meta name="keywords"
+        content="software development, web development, mobile apps, AI solutions, UI/UX design, SaaS, cloud architecture" />
     <link rel="canonical" href="https://logixifylab.com" />
 
     <!-- Open Graph -->
     <meta property="og:title" content="Logixify Lab — Premium Software Development Agency" />
-    <meta property="og:description" content="Build innovative software products with Logixify Lab. Web, mobile, AI, and enterprise solutions by expert developers." />
+    <meta property="og:description"
+        content="Build innovative software products with Logixify Lab. Web, mobile, AI, and enterprise solutions by expert developers." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://logixifylab.com" />
     <meta property="og:image" content="https://logixifylab.com/og-image.jpg" />
@@ -25,12 +29,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="shortcut icon" href="./Images/logo.jpeg" type="image/jpeg">
 
     <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+        rel="stylesheet" />
 
     <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
     <!-- AOS.js -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
@@ -61,2258 +69,33 @@
         }
     </script>
 
-    <!-- FAQ Schema -->
     <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                { "@type": "Question", "name": "What types of projects do you specialize in?", "acceptedAnswer": { "@type": "Answer", "text": "We specialize in custom software development, web and mobile applications, AI/ML solutions, SaaS platforms, e-commerce solutions, and enterprise digital transformation projects." } },
-                { "@type": "Question", "name": "How long does it take to build a software product?", "acceptedAnswer": { "@type": "Answer", "text": "Timeline varies by complexity. An MVP typically takes 8-12 weeks, a full product 3-6 months, and enterprise solutions 6-12 months." } },
-                { "@type": "Question", "name": "How much does it cost to build software?", "acceptedAnswer": { "@type": "Answer", "text": "Costs range from $15,000 for MVPs to $500K+ for enterprise platforms. We offer flexible engagement models including fixed-price, time & material, and dedicated teams." } }
-            ]
-        }
-    </script>
-
-    <style>
-        /* ===================== CSS CUSTOM PROPERTIES ===================== */
-        :root {
-            --bg: #0A0A0A;
-            --card-bg: #141414;
-            --surface: #1A1A1A;
-            --primary: #6C63FF;
-            --primary-light: #8B83FF;
-            --primary-dark: #4A42CC;
-            --accent: #00D4FF;
-            --secondary: #FF6B6B;
-            --gradient-1: linear-gradient(135deg, #6C63FF, #00D4FF);
-            --gradient-2: linear-gradient(135deg, #FF6B6B, #FFB84D);
-            --text-primary: #FFFFFF;
-            --text-secondary: #B0B0B0;
-            --text-muted: #6B6B6B;
-            --border: rgba(255, 255, 255, 0.06);
-            --glass-bg: rgba(20, 20, 20, 0.75);
-            --shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.9);
-            --radius-card: 24px;
-            --radius-btn: 60px;
-            --container: 1280px;
-            --font-heading: 'Space Grotesk', sans-serif;
-            --font-body: 'Inter', sans-serif;
-            --transition: 0.3s ease;
-        }
-
-        /* ===================== RESET & BASE ===================== */
-        *,
-        *::before,
-        *::after {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            font-size: 16px;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        body {
-            font-family: var(--font-body);
-            background: var(--bg);
-            color: var(--text-primary);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-        }
-        a {
-            text-decoration: none;
-            color: inherit;
-            transition: var(--transition);
-        }
-        ul,
-        ol {
-            list-style: none;
-        }
-        button {
-            border: none;
-            background: none;
-            cursor: pointer;
-            font-family: inherit;
-        }
-        input,
-        textarea,
-        select {
-            font-family: inherit;
-            outline: none;
-        }
-
-        .container {
-            max-width: var(--container);
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        /* ===================== PRE-LOADER ===================== */
-        #preloader {
-            position: fixed;
-            inset: 0;
-            z-index: 99999;
-            background: var(--bg);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            transition: opacity 0.5s ease, visibility 0.5s ease;
-        }
-        #preloader.hidden {
-            opacity: 0;
-            visibility: hidden;
-            pointer-events: none;
-        }
-
-        .preloader-logo {
-            font-family: var(--font-heading);
-            font-size: 2rem;
-            font-weight: 800;
-            margin-bottom: 40px;
-        }
-        .preloader-logo span:first-child {
-            color: var(--text-primary);
-        }
-        .preloader-logo span:last-child {
-            background: var(--gradient-1);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .preloader-bar-track {
-            width: 200px;
-            height: 3px;
-            background: var(--surface);
-            border-radius: 10px;
-            overflow: hidden;
-        }
-        .preloader-bar-fill {
-            height: 100%;
-            width: 0%;
-            background: var(--gradient-1);
-            border-radius: 10px;
-            animation: preloaderFill 2.2s ease-in-out forwards;
-        }
-        @keyframes preloaderFill {
-            0% {
-                width: 0%;
-            }
-            100% {
-                width: 100%;
-            }
-        }
-
-        .preloader-text {
-            margin-top: 16px;
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        /* ===================== CUSTOM CURSOR ===================== */
-        .cursor-dot {
-            width: 8px;
-            height: 8px;
-            background: var(--primary);
-            border-radius: 50%;
-            position: fixed;
-            top: 0;
-            left: 0;
-            pointer-events: none;
-            z-index: 99998;
-            transition: transform 0.1s ease;
-        }
-        .cursor-ring {
-            width: 40px;
-            height: 40px;
-            border: 1.5px solid var(--primary-light);
-            border-radius: 50%;
-            position: fixed;
-            top: 0;
-            left: 0;
-            pointer-events: none;
-            z-index: 99997;
-            transition: transform 0.15s ease, width 0.3s ease, height 0.3s ease, border-color 0.3s ease;
-            transform: translate(-50%, -50%);
-        }
-        .cursor-ring.hover {
-            width: 60px;
-            height: 60px;
-            border-color: var(--accent);
-        }
-
-        @media (max-width: 1024px) {
-            .cursor-dot,
-            .cursor-ring {
-                display: none;
-            }
-        }
-
-        /* ===================== NAVIGATION ===================== */
-        .navbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 9000;
-            padding: 20px 0;
-            transition: all 0.4s ease;
-        }
-        .navbar.scrolled {
-            padding: 12px 0;
-            background: var(--glass-bg);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid var(--border);
-        }
-        .navbar-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .nav-logo {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-        .nav-logo .logo-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            background: var(--gradient-1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-right: 8px;
-            font-size: 1rem;
-            color: #fff;
-        }
-        .nav-logo span:first-child {
-            color: var(--text-primary);
-        }
-        .nav-logo span:last-child {
-            background: var(--gradient-1);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .hiring-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 0.7rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-            background: rgba(0, 212, 255, 0.1);
-            color: var(--accent);
-            border: 1px solid rgba(0, 212, 255, 0.2);
-            margin-left: 16px;
-        }
-        .hiring-badge::before {
-            content: '';
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--accent);
-            animation: pulse-dot 2s infinite;
-        }
-        @keyframes pulse-dot {
-            0%,
-            100% {
-                opacity: 1;
-            }
-            50% {
-                opacity: 0.3;
-            }
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-        }
-        .nav-links a {
-            font-size: 0.875rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            position: relative;
-            padding: 4px 0;
-        }
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--gradient-1);
-            border-radius: 2px;
-            transition: width 0.3s ease;
-        }
-        .nav-links a:hover,
-        .nav-links a.active {
-            color: var(--text-primary);
-        }
-        .nav-links a:hover::after,
-        .nav-links a.active::after {
-            width: 100%;
-        }
-
-        .nav-cta {
-            padding: 10px 28px;
-            border-radius: var(--radius-btn);
-            background: var(--gradient-1);
-            color: #fff;
-            font-size: 0.875rem;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-        .nav-cta:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(108, 99, 255, 0.4);
-        }
-
-        /* Hamburger */
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            z-index: 9001;
-            padding: 8px;
-        }
-        .hamburger span {
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            border-radius: 2px;
-            transition: all 0.3s ease;
-        }
-        .hamburger.active span:nth-child(1) {
-            transform: rotate(45deg) translate(5px, 5px);
-        }
-        .hamburger.active span:nth-child(2) {
-            opacity: 0;
-        }
-        .hamburger.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(5px, -5px);
-        }
-
-        /* Mobile Drawer */
-        .mobile-drawer {
-            position: fixed;
-            top: 0;
-            right: -100%;
-            width: 320px;
-            height: 100vh;
-            background: var(--card-bg);
-            z-index: 9000;
-            padding: 100px 32px 32px;
-            transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            border-left: 1px solid var(--border);
-            overflow-y: auto;
-        }
-        .mobile-drawer.open {
-            right: 0;
-        }
-        .mobile-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.6);
-            z-index: 8999;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-        }
-        .mobile-overlay.open {
-            opacity: 1;
-            visibility: visible;
-        }
-        .mobile-drawer a {
-            display: block;
-            padding: 14px 0;
-            font-size: 1.1rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            border-bottom: 1px solid var(--border);
-        }
-        .mobile-drawer a:hover {
-            color: var(--text-primary);
-            padding-left: 8px;
-        }
-        .mobile-drawer .nav-cta {
-            display: inline-block;
-            margin-top: 24px;
-            text-align: center;
-        }
-
-        @media (max-width: 1024px) {
-            .nav-links,
-            .nav-cta-desktop {
-                display: none;
-            }
-            .hamburger {
-                display: flex;
-            }
-        }
-
-        /* ===================== HERO ===================== */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            position: relative;
-            overflow: hidden;
-            padding: 120px 0 80px;
-        }
-
-        .hero-bg-shapes {
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            overflow: hidden;
-        }
-        .hero-shape {
-            position: absolute;
-            border-radius: 50%;
-            opacity: 0.06;
-        }
-        .hero-shape-1 {
-            width: 600px;
-            height: 600px;
-            background: var(--primary);
-            top: -200px;
-            right: -100px;
-            animation: floatShape 20s ease-in-out infinite;
-        }
-        .hero-shape-2 {
-            width: 400px;
-            height: 400px;
-            background: var(--accent);
-            bottom: -100px;
-            left: -100px;
-            animation: floatShape 15s ease-in-out infinite reverse;
-        }
-        .hero-shape-3 {
-            width: 300px;
-            height: 300px;
-            background: var(--secondary);
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            animation: floatShape 18s ease-in-out infinite;
-        }
-
-        @keyframes floatShape {
-            0%,
-            100% {
-                transform: translate(0, 0) scale(1);
-            }
-            25% {
-                transform: translate(30px, -30px) scale(1.05);
-            }
-            50% {
-                transform: translate(-20px, 20px) scale(0.95);
-            }
-            75% {
-                transform: translate(10px, -10px) scale(1.02);
-            }
-        }
-
-        .hero-grid-pattern {
-            position: absolute;
-            inset: 0;
-            background-image:
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 60px 60px;
-            mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 860px;
-        }
-
-        .hero-status {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 8px 20px;
-            border-radius: 40px;
-            font-size: 0.8rem;
-            font-weight: 500;
-            background: rgba(108, 99, 255, 0.1);
-            border: 1px solid rgba(108, 99, 255, 0.2);
-            color: var(--primary-light);
-            margin-bottom: 32px;
-        }
-        .hero-status-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: #22c55e;
-            animation: pulse-dot 1.5s infinite;
-        }
-
-        .hero h1 {
-            font-family: var(--font-heading);
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            font-weight: 800;
-            line-height: 1.05;
-            letter-spacing: -0.03em;
-            margin-bottom: 24px;
-        }
-        .hero h1 .gradient-text {
-            background: var(--gradient-1);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .hero-subtitle {
-            font-size: 1.125rem;
-            font-weight: 300;
-            color: var(--text-secondary);
-            line-height: 1.7;
-            max-width: 620px;
-            margin-bottom: 40px;
-        }
-        .hero-subtitle .typed-cursor {
-            display: inline-block;
-            width: 2px;
-            height: 1.2em;
-            background: var(--primary);
-            margin-left: 2px;
-            animation: blink 1s infinite;
-            vertical-align: text-bottom;
-        }
-        @keyframes blink {
-            0%,
-            100% {
-                opacity: 1;
-            }
-            50% {
-                opacity: 0;
-            }
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 16px;
-            flex-wrap: wrap;
-            margin-bottom: 60px;
-        }
-
-        .btn-primary {
-            padding: 16px 40px;
-            border-radius: var(--radius-btn);
-            background: var(--gradient-1);
-            color: #fff;
-            font-size: 0.9375rem;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-        .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 40px rgba(108, 99, 255, 0.35);
-        }
-        .btn-primary .ripple {
-            position: absolute;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.3);
-            transform: scale(0);
-            animation: rippleEffect 0.6s ease-out;
-        }
-        @keyframes rippleEffect {
-            to {
-                transform: scale(4);
-                opacity: 0;
-            }
-        }
-
-        .btn-outline {
-            padding: 16px 40px;
-            border-radius: var(--radius-btn);
-            border: 1.5px solid rgba(255, 255, 255, 0.15);
-            color: var(--text-primary);
-            font-size: 0.9375rem;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.3s ease;
-        }
-        .btn-outline:hover {
-            border-color: var(--primary);
-            color: var(--primary-light);
-            transform: translateY(-3px);
-        }
-
-        .hero-trust-badges {
-            display: flex;
-            gap: 40px;
-            flex-wrap: wrap;
-        }
-        .trust-badge {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
-        .trust-badge-value {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-        .trust-badge-label {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            font-weight: 400;
-        }
-
-        /* ===================== STATS BAR ===================== */
-        .stats-bar {
-            padding: 60px 0;
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-            background: var(--card-bg);
-        }
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(6, 1fr);
-            gap: 24px;
-            text-align: center;
-        }
-        .stat-item {
-            position: relative;
-        }
-        .stat-item:not(:last-child)::after {
-            content: '';
-            position: absolute;
-            right: 0;
-            top: 10%;
-            height: 80%;
-            width: 1px;
-            background: var(--border);
-        }
-        .stat-number {
-            font-family: var(--font-heading);
-            font-size: 2.25rem;
-            font-weight: 800;
-            background: var(--gradient-1);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            line-height: 1.2;
-        }
-        .stat-label {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            margin-top: 4px;
-            font-weight: 400;
-        }
-
-        @media (max-width: 768px) {
-            .stats-grid {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 32px;
-            }
-            .stat-item:nth-child(3)::after {
-                display: none;
-            }
-        }
-        @media (max-width: 480px) {
-            .stats-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            .stat-item:nth-child(2)::after,
-            .stat-item:nth-child(4)::after,
-            .stat-item:nth-child(6)::after {
-                display: none;
-            }
-        }
-
-        /* ===================== MARQUEE ===================== */
-        .marquee-section {
-            padding: 48px 0;
-            overflow: hidden;
-            background: var(--bg);
-            position: relative;
-        }
-        .marquee-label {
-            text-align: center;
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            color: var(--text-muted);
-            margin-bottom: 32px;
-        }
-        .marquee-track {
-            display: flex;
-            gap: 60px;
-            animation: marquee 30s linear infinite;
-            width: max-content;
-        }
-        .marquee-track:hover {
-            animation-play-state: paused;
-        }
-        .marquee-item {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: rgba(255, 255, 255, 0.12);
-            white-space: nowrap;
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            transition: color 0.3s ease;
-        }
-        .marquee-item:hover {
-            color: rgba(255, 255, 255, 0.3);
-        }
-        .marquee-item i {
-            font-size: 1.8rem;
-        }
-        @keyframes marquee {
-            0% {
-                transform: translateX(0);
-            }
-            100% {
-                transform: translateX(-50%);
-            }
-        }
-
-        .marquee-fade-left,
-        .marquee-fade-right {
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            width: 120px;
-            z-index: 2;
-            pointer-events: none;
-        }
-        .marquee-fade-left {
-            left: 0;
-            background: linear-gradient(to right, var(--bg), transparent);
-        }
-        .marquee-fade-right {
-            right: 0;
-            background: linear-gradient(to left, var(--bg), transparent);
-        }
-
-        /* ===================== SECTION COMMON ===================== */
-        section {
-            padding: 100px 0;
-        }
-        .section-label {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            color: var(--primary-light);
-            margin-bottom: 16px;
-        }
-        .section-label i {
-            font-size: 0.65rem;
-        }
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: clamp(2rem, 4vw, 3rem);
-            font-weight: 800;
-            line-height: 1.15;
-            letter-spacing: -0.02em;
-            margin-bottom: 20px;
-        }
-        .section-desc {
-            font-size: 1.0625rem;
-            color: var(--text-secondary);
-            line-height: 1.7;
-            max-width: 600px;
-            font-weight: 300;
-        }
-
-        /* ===================== ABOUT ===================== */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 80px;
-            align-items: center;
-        }
-
-        .about-highlights {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-            margin-top: 32px;
-        }
-        .about-highlight-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 0.9375rem;
-            color: var(--text-secondary);
-        }
-        .about-highlight-item i {
-            color: var(--accent);
-            font-size: 0.75rem;
-            width: 24px;
-            height: 24px;
-            border-radius: 50%;
-            background: rgba(0, 212, 255, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .about-stats-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-        .about-stat-card {
-            padding: 28px;
-            border-radius: var(--radius-card);
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            transition: all 0.3s ease;
-        }
-        .about-stat-card:hover {
-            border-color: rgba(108, 99, 255, 0.3);
-            transform: translateY(-4px);
-        }
-        .about-stat-card .stat-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 14px;
-            background: rgba(108, 99, 255, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 16px;
-            font-size: 1.2rem;
-            color: var(--primary-light);
-        }
-        .about-stat-card .stat-value {
-            font-family: var(--font-heading);
-            font-size: 1.75rem;
-            font-weight: 800;
-            margin-bottom: 4px;
-        }
-        .about-stat-card .stat-desc {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-        }
-
-        .about-image-placeholder {
-            width: 100%;
-            aspect-ratio: 4/3;
-            border-radius: var(--radius-card);
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: 24px;
-            position: relative;
-            overflow: hidden;
-        }
-        .about-image-placeholder::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(135deg, rgba(108, 99, 255, 0.05), rgba(0, 212, 255, 0.05));
-        }
-        .about-image-placeholder i {
-            font-size: 3rem;
-            color: var(--text-muted);
-            opacity: 0.3;
-        }
-
-        @media (max-width: 768px) {
-            .about-grid {
-                grid-template-columns: 1fr;
-                gap: 48px;
-            }
-        }
-
-        /* ===================== SERVICES ===================== */
-        .services-section {
-            background: var(--card-bg);
-        }
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-top: 60px;
-        }
-        .service-card {
-            padding: 36px;
-            border-radius: var(--radius-card);
-            background: var(--surface);
-            border: 1px solid var(--border);
-            transition: all 0.4s ease;
-            position: relative;
-            overflow: hidden;
-        }
-        .service-card::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(135deg, rgba(108, 99, 255, 0.05), transparent);
-            opacity: 0;
-            transition: opacity 0.4s ease;
-        }
-        .service-card:hover {
-            transform: translateY(-8px);
-            border-color: rgba(108, 99, 255, 0.3);
-            box-shadow: 0 20px 60px rgba(108, 99, 255, 0.1);
-        }
-        .service-card:hover::before {
-            opacity: 1;
-        }
-
-        .service-icon {
-            width: 56px;
-            height: 56px;
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.3rem;
-            color: #fff;
-            margin-bottom: 20px;
-            position: relative;
-            z-index: 1;
-        }
-        .service-card h3 {
-            font-family: var(--font-heading);
-            font-size: 1.25rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-            position: relative;
-            z-index: 1;
-        }
-        .service-card p {
-            font-size: 0.875rem;
-            color: var(--text-secondary);
-            line-height: 1.6;
-            margin-bottom: 20px;
-            position: relative;
-            z-index: 1;
-        }
-        .service-link {
-            font-size: 0.875rem;
-            font-weight: 600;
-            color: var(--primary-light);
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            position: relative;
-            z-index: 1;
-        }
-        .service-link i {
-            transition: transform 0.3s ease;
-            font-size: 0.75rem;
-        }
-        .service-card:hover .service-link i {
-            transform: translateX(4px);
-        }
-
-        @media (max-width: 1024px) {
-            .services-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-        @media (max-width: 600px) {
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== PROCESS ===================== */
-        .process-timeline {
-            display: grid;
-            grid-template-columns: repeat(6, 1fr);
-            gap: 0;
-            margin-top: 60px;
-            position: relative;
-        }
-        .process-timeline::before {
-            content: '';
-            position: absolute;
-            top: 48px;
-            left: 8.33%;
-            right: 8.33%;
-            height: 2px;
-            background: var(--border);
-        }
-        .process-step {
-            text-align: center;
-            position: relative;
-            padding: 0 12px;
-        }
-        .step-number {
-            width: 96px;
-            height: 96px;
-            border-radius: 50%;
-            background: var(--card-bg);
-            border: 2px solid var(--border);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 24px;
-            position: relative;
-            z-index: 2;
-            transition: all 0.4s ease;
-        }
-        .process-step:hover .step-number {
-            border-color: var(--primary);
-            background: rgba(108, 99, 255, 0.1);
-            box-shadow: 0 0 30px rgba(108, 99, 255, 0.2);
-        }
-        .step-number .num {
-            font-family: var(--font-heading);
-            font-size: 1.25rem;
-            font-weight: 800;
-            color: var(--primary-light);
-        }
-        .step-number .step-icon {
-            font-size: 1.5rem;
-            margin-top: 2px;
-        }
-        .process-step h4 {
-            font-family: var(--font-heading);
-            font-size: 1rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .process-step p {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            line-height: 1.5;
-        }
-
-        @media (max-width: 1024px) {
-            .process-timeline {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 40px;
-            }
-            .process-timeline::before {
-                display: none;
-            }
-        }
-        @media (max-width: 600px) {
-            .process-timeline {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        /* ===================== TECH STACK ===================== */
-        .tech-section {
-            background: var(--card-bg);
-        }
-        .tech-categories {
-            margin-top: 60px;
-        }
-        .tech-category {
-            margin-bottom: 40px;
-        }
-        .tech-category-title {
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 16px;
-            color: var(--text-secondary);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .tech-category-title i {
-            color: var(--primary-light);
-        }
-        .tech-items {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-        .tech-item {
-            padding: 12px 24px;
-            border-radius: 14px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            font-size: 0.875rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.3s ease;
-            cursor: default;
-        }
-        .tech-item:hover {
-            border-color: rgba(108, 99, 255, 0.3);
-            color: var(--text-primary);
-            transform: translateY(-2px);
-            background: rgba(108, 99, 255, 0.05);
-        }
-        .tech-item i {
-            font-size: 1.1rem;
-        }
-
-        /* ===================== PORTFOLIO ===================== */
-        .portfolio-filters {
-            display: flex;
-            gap: 8px;
-            margin-bottom: 40px;
-            flex-wrap: wrap;
-        }
-        .filter-btn {
-            padding: 10px 24px;
-            border-radius: 40px;
-            font-size: 0.8125rem;
-            font-weight: 500;
-            color: var(--text-muted);
-            border: 1px solid var(--border);
-            transition: all 0.3s ease;
-        }
-        .filter-btn:hover {
-            color: var(--text-primary);
-            border-color: rgba(255, 255, 255, 0.15);
-        }
-        .filter-btn.active {
-            background: var(--gradient-1);
-            color: #fff;
-            border-color: transparent;
-        }
-
-        .portfolio-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-        }
-        .portfolio-card {
-            border-radius: var(--radius-card);
-            overflow: hidden;
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            transition: all 0.4s ease;
-            position: relative;
-        }
-        .portfolio-card:hover {
-            transform: translateY(-8px);
-            border-color: rgba(108, 99, 255, 0.3);
-        }
-
-        .portfolio-image {
-            width: 100%;
-            aspect-ratio: 16/10;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .portfolio-image i {
-            font-size: 3rem;
-            color: rgba(255, 255, 255, 0.15);
-            position: relative;
-            z-index: 1;
-        }
-        .portfolio-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(10, 10, 10, 0.95) 0%, rgba(10, 10, 10, 0.3) 50%, transparent 100%);
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            padding: 24px;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-        }
-        .portfolio-card:hover .portfolio-overlay {
-            opacity: 1;
-        }
-
-        .portfolio-info {
-            padding: 24px;
-        }
-        .portfolio-tags {
-            display: flex;
-            gap: 6px;
-            margin-bottom: 12px;
-            flex-wrap: wrap;
-        }
-        .portfolio-tag {
-            padding: 4px 10px;
-            border-radius: 6px;
-            font-size: 0.6875rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        .portfolio-card h3 {
-            font-family: var(--font-heading);
-            font-size: 1.25rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .portfolio-card .portfolio-desc {
-            font-size: 0.8125rem;
-            color: var(--text-muted);
-            margin-bottom: 16px;
-        }
-        .portfolio-tech {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            margin-bottom: 16px;
-        }
-        .portfolio-tech span {
-            color: var(--primary-light);
-        }
-
-        .portfolio-actions {
-            display: flex;
-            gap: 12px;
-        }
-        .portfolio-actions a {
-            padding: 8px 20px;
-            border-radius: 40px;
-            font-size: 0.8125rem;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-        .portfolio-actions .view-btn {
-            background: var(--gradient-1);
-            color: #fff;
-        }
-        .portfolio-actions .case-btn {
-            border: 1px solid var(--border);
-            color: var(--text-secondary);
-        }
-        .portfolio-actions a:hover {
-            transform: translateY(-2px);
-        }
-
-        @media (max-width: 1024px) {
-            .portfolio-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-        @media (max-width: 600px) {
-            .portfolio-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== WHY CHOOSE ===================== */
-        .why-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 24px;
-            margin-top: 60px;
-        }
-        .why-card {
-            padding: 32px;
-            border-radius: var(--radius-card);
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            text-align: center;
-            transition: all 0.4s ease;
-        }
-        .why-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(108, 99, 255, 0.2);
-        }
-        .why-card .why-icon {
-            font-size: 2rem;
-            margin-bottom: 16px;
-            width: 64px;
-            height: 64px;
-            border-radius: 20px;
-            background: rgba(108, 99, 255, 0.08);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        .why-card h4 {
-            font-family: var(--font-heading);
-            font-size: 1.0625rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .why-card p {
-            font-size: 0.8125rem;
-            color: var(--text-muted);
-            line-height: 1.6;
-        }
-
-        @media (max-width: 1024px) {
-            .why-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-        @media (max-width: 480px) {
-            .why-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== TESTIMONIALS ===================== */
-        .testimonials-section {
-            background: var(--card-bg);
-            overflow: hidden;
-        }
-        .swiper {
-            padding: 40px 0 60px;
-        }
-        .testimonial-card {
-            padding: 40px;
-            border-radius: var(--radius-card);
-            background: var(--surface);
-            border: 1px solid var(--border);
-            min-height: 340px;
-            display: flex;
-            flex-direction: column;
-        }
-        .testimonial-stars {
-            color: #FFB84D;
-            font-size: 0.875rem;
-            margin-bottom: 20px;
-            display: flex;
-            gap: 2px;
-        }
-        .testimonial-text {
-            font-size: 1rem;
-            color: var(--text-secondary);
-            line-height: 1.7;
-            flex: 1;
-            font-style: italic;
-            font-weight: 300;
-            margin-bottom: 24px;
-        }
-        .testimonial-author {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-        .testimonial-avatar {
-            width: 48px;
-            height: 48px;
-            border-radius: 50%;
-            background: var(--gradient-1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 1rem;
-            color: #fff;
-            flex-shrink: 0;
-        }
-        .testimonial-name {
-            font-weight: 600;
-            font-size: 0.9375rem;
-        }
-        .testimonial-role {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-        }
-        .testimonial-company {
-            font-size: 0.75rem;
-            color: var(--primary-light);
-            font-weight: 500;
-        }
-
-        .swiper-pagination-bullet {
-            background: var(--text-muted) !important;
-            opacity: 0.4 !important;
-            width: 8px !important;
-            height: 8px !important;
-        }
-        .swiper-pagination-bullet-active {
-            background: var(--primary) !important;
-            opacity: 1 !important;
-            width: 24px !important;
-            border-radius: 4px !important;
-        }
-        .swiper-button-next,
-        .swiper-button-prev {
-            color: var(--text-muted) !important;
-            transition: color 0.3s ease;
-        }
-        .swiper-button-next:hover,
-        .swiper-button-prev:hover {
-            color: var(--primary-light) !important;
-        }
-
-        /* ===================== PRICING ===================== */
-        .pricing-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-top: 60px;
-            align-items: start;
-        }
-        .pricing-card {
-            padding: 40px;
-            border-radius: var(--radius-card);
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            transition: all 0.4s ease;
-            position: relative;
-        }
-        .pricing-card.featured {
-            border-color: var(--primary);
-            background: linear-gradient(180deg, rgba(108, 99, 255, 0.08) 0%, var(--card-bg) 40%);
-            transform: scale(1.04);
-        }
-        .pricing-card.featured::before {
-            content: 'Most Popular';
-            position: absolute;
-            top: -14px;
-            left: 50%;
-            transform: translateX(-50%);
-            padding: 6px 20px;
-            border-radius: 20px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            background: var(--gradient-1);
-            color: #fff;
-            white-space: nowrap;
-        }
-        .pricing-card:hover {
-            transform: translateY(-6px);
-        }
-        .pricing-card.featured:hover {
-            transform: scale(1.04) translateY(-6px);
-        }
-
-        .pricing-plan-name {
-            font-size: 0.8125rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--text-muted);
-            margin-bottom: 12px;
-        }
-        .pricing-price {
-            font-family: var(--font-heading);
-            font-size: 3rem;
-            font-weight: 800;
-            margin-bottom: 4px;
-        }
-        .pricing-price span {
-            font-size: 1rem;
-            font-weight: 400;
-            color: var(--text-muted);
-        }
-        .pricing-desc {
-            font-size: 0.8125rem;
-            color: var(--text-muted);
-            margin-bottom: 32px;
-        }
-
-        .pricing-features {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            margin-bottom: 36px;
-        }
-        .pricing-feature {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 0.875rem;
-            color: var(--text-secondary);
-        }
-        .pricing-feature i {
-            color: var(--accent);
-            font-size: 0.75rem;
-            width: 20px;
-            text-align: center;
-        }
-
-        .pricing-cta {
-            width: 100%;
-            padding: 14px;
-            border-radius: var(--radius-btn);
-            font-size: 0.9375rem;
-            font-weight: 600;
-            text-align: center;
-            transition: all 0.3s ease;
-        }
-        .pricing-cta.primary {
-            background: var(--gradient-1);
-            color: #fff;
-        }
-        .pricing-cta.primary:hover {
-            box-shadow: 0 8px 30px rgba(108, 99, 255, 0.4);
-        }
-        .pricing-cta.outline {
-            border: 1.5px solid var(--border);
-            color: var(--text-primary);
-        }
-        .pricing-cta.outline:hover {
-            border-color: var(--primary);
-        }
-
-        @media (max-width: 768px) {
-            .pricing-grid {
-                grid-template-columns: 1fr;
-                max-width: 420px;
-                margin-left: auto;
-                margin-right: auto;
-            }
-            .pricing-card.featured {
-                transform: none;
-            }
-            .pricing-card.featured:hover {
-                transform: translateY(-6px);
-            }
-        }
-
-        /* ===================== FAQ ===================== */
-        .faq-section {
-            background: var(--card-bg);
-        }
-        .faq-categories {
-            display: flex;
-            gap: 8px;
-            margin-bottom: 40px;
-            flex-wrap: wrap;
-        }
-        .faq-cat-btn {
-            padding: 8px 20px;
-            border-radius: 40px;
-            font-size: 0.8125rem;
-            font-weight: 500;
-            color: var(--text-muted);
-            border: 1px solid var(--border);
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-        .faq-cat-btn.active {
-            background: var(--gradient-1);
-            color: #fff;
-            border-color: transparent;
-        }
-
-        .faq-list {
-            max-width: 800px;
-        }
-        .faq-item {
-            border-bottom: 1px solid var(--border);
-        }
-        .faq-question {
-            width: 100%;
-            padding: 24px 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            text-align: left;
-            font-size: 1.0625rem;
-            font-weight: 500;
-            color: var(--text-primary);
-            cursor: pointer;
-            transition: color 0.3s ease;
-        }
-        .faq-question:hover {
-            color: var(--primary-light);
-        }
-        .faq-question i {
-            color: var(--text-muted);
-            transition: transform 0.3s ease;
-            font-size: 0.75rem;
-        }
-        .faq-item.open .faq-question i {
-            transform: rotate(180deg);
-            color: var(--primary-light);
-        }
-
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.4s ease, padding 0.4s ease;
-        }
-        .faq-item.open .faq-answer {
-            max-height: 300px;
-            padding-bottom: 24px;
-        }
-        .faq-answer p {
-            font-size: 0.9375rem;
-            color: var(--text-secondary);
-            line-height: 1.7;
-        }
-
-        /* ===================== BLOG ===================== */
-        .blog-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-top: 60px;
-        }
-        .blog-card {
-            border-radius: var(--radius-card);
-            overflow: hidden;
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            transition: all 0.4s ease;
-        }
-        .blog-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(108, 99, 255, 0.2);
-        }
-        .blog-image {
-            width: 100%;
-            aspect-ratio: 16/9;
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
-        .blog-image i {
-            font-size: 2.5rem;
-            color: rgba(255, 255, 255, 0.1);
-        }
-        .blog-category-badge {
-            position: absolute;
-            top: 16px;
-            left: 16px;
-            padding: 4px 12px;
-            border-radius: 6px;
-            font-size: 0.6875rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            background: var(--gradient-1);
-            color: #fff;
-            z-index: 1;
-        }
-        .blog-info {
-            padding: 24px;
-        }
-        .blog-meta {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            margin-bottom: 12px;
-            display: flex;
-            gap: 16px;
-        }
-        .blog-card h3 {
-            font-family: var(--font-heading);
-            font-size: 1.125rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-            line-height: 1.4;
-            transition: color 0.3s ease;
-        }
-        .blog-card:hover h3 {
-            color: var(--primary-light);
-        }
-        .blog-excerpt {
-            font-size: 0.8125rem;
-            color: var(--text-muted);
-            line-height: 1.6;
-            margin-bottom: 16px;
-        }
-        .blog-read-more {
-            font-size: 0.8125rem;
-            font-weight: 600;
-            color: var(--primary-light);
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .blog-read-more i {
-            font-size: 0.7rem;
-            transition: transform 0.3s ease;
-        }
-        .blog-card:hover .blog-read-more i {
-            transform: translateX(4px);
-        }
-
-        @media (max-width: 768px) {
-            .blog-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== CONTACT ===================== */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.2fr;
-            gap: 60px;
-            margin-top: 60px;
-        }
-        .contact-info {
-            display: flex;
-            flex-direction: column;
-            gap: 28px;
-        }
-        .contact-info-item {
-            display: flex;
-            gap: 16px;
-        }
-        .contact-info-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 14px;
-            background: rgba(108, 99, 255, 0.08);
-            border: 1px solid rgba(108, 99, 255, 0.15);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--primary-light);
-            font-size: 1rem;
-            flex-shrink: 0;
-        }
-        .contact-info-label {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 4px;
-        }
-        .contact-info-value {
-            font-size: 0.9375rem;
-            font-weight: 500;
-            color: var(--text-primary);
-        }
-        .contact-info-value a:hover {
-            color: var(--primary-light);
-        }
-
-        .contact-social {
-            display: flex;
-            gap: 12px;
-            margin-top: 12px;
-        }
-        .contact-social a {
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-muted);
-            font-size: 1rem;
-            transition: all 0.3s ease;
-        }
-        .contact-social a:hover {
-            border-color: var(--primary);
-            color: var(--primary-light);
-            transform: translateY(-3px);
-        }
-
-        .contact-form {
-            padding: 40px;
-            border-radius: var(--radius-card);
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-        }
-        .form-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
-        }
-        .form-group {
-            margin-bottom: 16px;
-        }
-        .form-group label {
-            display: block;
-            font-size: 0.8125rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            margin-bottom: 8px;
-        }
-        .form-group input,
-        .form-group select,
-        .form-group textarea {
-            width: 100%;
-            padding: 14px 18px;
-            border-radius: 14px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-            font-size: 0.9375rem;
-            transition: all 0.3s ease;
-        }
-        .form-group input::placeholder,
-        .form-group textarea::placeholder {
-            color: var(--text-muted);
-        }
-        .form-group input:focus,
-        .form-group select:focus,
-        .form-group textarea:focus {
-            border-color: var(--primary);
-            box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
-        }
-        .form-group select {
-            appearance: none;
-            cursor: pointer;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%236B6B6B' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
-            background-repeat: no-repeat;
-            background-position: right 16px center;
-        }
-        .form-group select option {
-            background: var(--card-bg);
-            color: var(--text-primary);
-        }
-        .form-group textarea {
-            resize: vertical;
-            min-height: 120px;
-        }
-        .form-group .error-msg {
-            font-size: 0.75rem;
-            color: var(--secondary);
-            margin-top: 4px;
-            display: none;
-        }
-        .form-group.error input,
-        .form-group.error select,
-        .form-group.error textarea {
-            border-color: var(--secondary);
-        }
-        .form-group.error .error-msg {
-            display: block;
-        }
-
-        .form-submit {
-            width: 100%;
-            padding: 16px;
-            border-radius: var(--radius-btn);
-            background: var(--gradient-1);
-            color: #fff;
-            font-size: 1rem;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-        }
-        .form-submit:hover {
-            box-shadow: 0 12px 40px rgba(108, 99, 255, 0.35);
-            transform: translateY(-2px);
-        }
-        .form-note {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            text-align: center;
-            margin-top: 12px;
-        }
-
-        .form-success {
-            display: none;
-            text-align: center;
-            padding: 40px;
-        }
-        .form-success.show {
-            display: block;
-        }
-        .form-success i {
-            font-size: 3rem;
-            color: #22c55e;
-            margin-bottom: 16px;
-        }
-        .form-success h4 {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .form-success p {
-            color: var(--text-secondary);
-        }
-
-        @media (max-width: 768px) {
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-            .form-row {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== NEWSLETTER ===================== */
-        .newsletter-section {
-            padding: 80px 0;
-            background: linear-gradient(135deg, rgba(108, 99, 255, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-        .newsletter-inner {
-            text-align: center;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-        .newsletter-inner h2 {
-            font-family: var(--font-heading);
-            font-size: 2rem;
-            font-weight: 800;
-            margin-bottom: 12px;
-        }
-        .newsletter-inner p {
-            font-size: 0.9375rem;
-            color: var(--text-secondary);
-            margin-bottom: 32px;
-        }
-        .newsletter-form {
-            display: flex;
-            gap: 12px;
-            max-width: 480px;
-            margin: 0 auto;
-        }
-        .newsletter-form input {
-            flex: 1;
-            padding: 14px 20px;
-            border-radius: var(--radius-btn);
-            background: var(--surface);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-            font-size: 0.9375rem;
-        }
-        .newsletter-form input:focus {
-            border-color: var(--primary);
-        }
-        .newsletter-form button {
-            padding: 14px 32px;
-            border-radius: var(--radius-btn);
-            background: var(--gradient-1);
-            color: #fff;
-            font-size: 0.9375rem;
-            font-weight: 600;
-            white-space: nowrap;
-            transition: all 0.3s ease;
-        }
-        .newsletter-form button:hover {
-            box-shadow: 0 8px 30px rgba(108, 99, 255, 0.4);
-        }
-        .newsletter-spam {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            margin-top: 12px;
-        }
-
-        @media (max-width: 480px) {
-            .newsletter-form {
-                flex-direction: column;
-            }
-        }
-
-        /* ===================== FOOTER ===================== */
-        .footer {
-            padding: 80px 0 0;
-            background: var(--card-bg);
-            border-top: 1px solid var(--border);
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1.4fr 1fr 1fr 1fr 1.2fr;
-            gap: 40px;
-            margin-bottom: 60px;
-        }
-        .footer-brand .nav-logo {
-            margin-bottom: 16px;
-        }
-        .footer-brand p {
-            font-size: 0.875rem;
-            color: var(--text-muted);
-            line-height: 1.7;
-            margin-bottom: 20px;
-        }
-        .footer-social {
-            display: flex;
-            gap: 10px;
-        }
-        .footer-social a {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-muted);
-            font-size: 0.875rem;
-            transition: all 0.3s ease;
-        }
-        .footer-social a:hover {
-            border-color: var(--primary);
-            color: var(--primary-light);
-        }
-
-        .footer-col h4 {
-            font-family: var(--font-heading);
-            font-size: 0.875rem;
-            font-weight: 700;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-        .footer-col a {
-            display: block;
-            font-size: 0.8125rem;
-            color: var(--text-muted);
-            padding: 5px 0;
-            transition: color 0.3s ease;
-        }
-        .footer-col a:hover {
-            color: var(--primary-light);
-            padding-left: 4px;
-        }
-
-        .footer-newsletter input {
-            width: 100%;
-            padding: 12px 16px;
-            border-radius: 12px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-            font-size: 0.8125rem;
-            margin-bottom: 10px;
-        }
-        .footer-newsletter input:focus {
-            border-color: var(--primary);
-        }
-        .footer-newsletter button {
-            width: 100%;
-            padding: 12px;
-            border-radius: 12px;
-            background: var(--gradient-1);
-            color: #fff;
-            font-size: 0.8125rem;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-        .footer-newsletter button:hover {
-            box-shadow: 0 6px 20px rgba(108, 99, 255, 0.3);
-        }
-
-        .footer-bottom {
-            padding: 24px 0;
-            border-top: 1px solid var(--border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.75rem;
-            color: var(--text-muted);
-        }
-        .footer-bottom-links {
-            display: flex;
-            gap: 24px;
-        }
-        .footer-bottom-links a:hover {
-            color: var(--text-secondary);
-        }
-
-        @media (max-width: 1024px) {
-            .footer-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-        @media (max-width: 600px) {
-            .footer-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-            .footer-bottom {
-                flex-direction: column;
-                gap: 12px;
-                text-align: center;
-            }
-        }
-
-        /* ===================== SCROLL TO TOP ===================== */
-        .scroll-top {
-            position: fixed;
-            bottom: 32px;
-            right: 32px;
-            z-index: 8000;
-            width: 48px;
-            height: 48px;
-            border-radius: 50%;
-            background: var(--gradient-1);
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1rem;
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(20px);
-            transition: all 0.3s ease;
-            box-shadow: 0 8px 30px rgba(108, 99, 255, 0.3);
-        }
-        .scroll-top.visible {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-        }
-        .scroll-top:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(108, 99, 255, 0.5);
-        }
-
-        /* ===================== CHAT BUBBLE ===================== */
-        .chat-bubble {
-            position: fixed;
-            bottom: 32px;
-            left: 32px;
-            z-index: 8000;
-            width: 56px;
-            height: 56px;
-            border-radius: 50%;
-            background: var(--gradient-2);
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.3rem;
-            cursor: pointer;
-            box-shadow: 0 8px 30px rgba(255, 107, 107, 0.3);
-            transition: all 0.3s ease;
-            animation: chatPulse 3s ease-in-out infinite;
-        }
-        .chat-bubble:hover {
-            transform: scale(1.1);
-        }
-        @keyframes chatPulse {
-            0%,
-            100% {
-                box-shadow: 0 8px 30px rgba(255, 107, 107, 0.3);
-            }
-            50% {
-                box-shadow: 0 8px 40px rgba(255, 107, 107, 0.5);
-            }
-        }
-
-        /* ===================== CERTIFIED BADGE ===================== */
-        .certified-badge {
-            position: fixed;
-            bottom: 100px;
-            left: 32px;
-            z-index: 8000;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            padding: 8px 16px;
-            border-radius: 30px;
-            background: var(--glass-bg);
-            backdrop-filter: blur(10px);
-            border: 1px solid var(--border);
-            font-size: 0.7rem;
-            color: var(--text-muted);
-            font-weight: 500;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-        }
-        .certified-badge.visible {
-            opacity: 1;
-            visibility: visible;
-        }
-        .certified-badge i {
-            color: #FFB84D;
-        }
-
-        /* ===================== PARTICLES ===================== */
-        #particles-canvas {
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            pointer-events: none;
-            opacity: 0.4;
-        }
-
-        /* ===================== FOCUS STATES ===================== */
-        *:focus-visible {
-            outline: 2px solid var(--primary);
-            outline-offset: 2px;
-        }
-
-        /* ===================== REDUCED MOTION ===================== */
-        @media (prefers-reduced-motion: reduce) {
-            *,
-            *::before,
-            *::after {
-                animation-duration: 0.01ms !important;
-                transition-duration: 0.01ms !important;
-            }
-            .marquee-track {
-                animation: none;
-            }
-        }
-
-        /* ===================== SELECTION ===================== */
-        ::selection {
-            background: rgba(108, 99, 255, 0.3);
-            color: #fff;
-        }
-
-        /* ===================== SCROLLBAR ===================== */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: var(--bg);
-        }
-        ::-webkit-scrollbar-thumb {
-            background: var(--surface);
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: var(--primary-dark);
-        }
-    </style>
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What types of projects do you specialize in?", "acceptedAnswer": {"@type": "Answer", "text": "We specialize in custom software development, web and mobile applications, SaaS platforms, AI/ML solutions, e-commerce platforms, and enterprise digital transformation projects."}},
+    {"@type": "Question", "name": "How long does it take to build a software product?", "acceptedAnswer": {"@type": "Answer", "text": "Timelines vary based on complexity. An MVP typically takes 8-12 weeks, a full product 4-8 months, and enterprise solutions 6-12 months. We provide detailed timelines during the discovery phase."}},
+    {"@type": "Question", "name": "What is your development process?", "acceptedAnswer": {"@type": "Answer", "text": "We follow a 6-step process: Discovery & Research, Strategy & Planning, Design & Prototyping, Development & Integration, Testing & QA, and Launch & Support. We use Agile methodology with regular sprint reviews."}},
+    {"@type": "Question", "name": "How do you ensure quality and security?", "acceptedAnswer": {"@type": "Answer", "text": "We implement comprehensive QA processes including automated testing, code reviews, security audits, OWASP compliance checks, and continuous integration/continuous deployment pipelines."}},
+    {"@type": "Question", "name": "Do you sign NDAs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we sign NDAs before any project discussion begins. We take confidentiality seriously and have standard NDA templates ready, or we can review your organization's NDA."}},
+    {"@type": "Question", "name": "What happens after launch?", "acceptedAnswer": {"@type": "Answer", "text": "We provide ongoing maintenance and support including bug fixes, performance monitoring, security updates, feature enhancements, and 24/7 technical support based on your plan."}},
+    {"@type": "Question", "name": "Do you offer maintenance services?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. We offer flexible maintenance plans including basic support, priority support with SLA guarantees, and full managed services with dedicated teams."}},
+    {"@type": "Question", "name": "How much does it cost to build software?", "acceptedAnswer": {"@type": "Answer", "text": "Costs depend on scope and complexity. Our engagement plans start at $3,000/month for starter projects. We provide detailed estimates after the discovery phase with transparent pricing."}}
+  ]
+}
+</script>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Preloader -->
     <div id="preloader" role="status" aria-label="Loading">
         <div class="preloader-logo"><span>Logixify</span><span>Lab</span></div>
-        <div class="preloader-bar-track"><div class="preloader-bar-fill"></div></div>
+        <div class="preloader-bar-track">
+            <div class="preloader-bar-fill"></div>
+        </div>
         <div class="preloader-text">Loading experience</div>
     </div>
 
@@ -2328,18 +111,19 @@
         <div class="container navbar-inner">
             <div style="display:flex;align-items:center;">
                 <a href="#home" class="nav-logo" aria-label="Logixify Lab Home">
-                    <div class="logo-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="logo-icon"><img src="Images/logo.jpeg" alt="logo" style="border-radius: 50%;"></div>
+                    <!-- <div class="logo-icon"><i class="fa-solid fa-code"></i></div> -->
                     <span>Logixify</span><span>Lab</span>
                 </a>
-                <span class="hiring-badge">We're Hiring</span>
+                <!-- <span class="hiring-badge">We're Hiring</span> -->
             </div>
             <div class="nav-links">
                 <a href="#home" class="active">Home</a>
                 <a href="#about">About</a>
                 <a href="#services">Services</a>
-                <a href="#portfolio">Portfolio</a>
-                <a href="#technologies">Technologies</a>
                 <a href="#process">Process</a>
+                <a href="#technologies">Technologies</a>
+                <a href="#portfolio">Portfolio</a>
                 <a href="#testimonials">Testimonials</a>
                 <a href="#blog">Blog</a>
                 <a href="#contact">Contact</a>
@@ -2357,9 +141,9 @@
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#technologies">Technologies</a>
         <a href="#process">Process</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#portfolio">Portfolio</a>        
         <a href="#testimonials">Testimonials</a>
         <a href="#blog">Blog</a>
         <a href="#contact">Contact</a>
@@ -2382,7 +166,8 @@
                 </div>
                 <h1>Building Digital Products<br>That <span class="gradient-text">Scale</span></h1>
                 <p class="hero-subtitle">
-                    We design, build, and launch innovative software solutions that transform businesses and delight users worldwide.<span class="typed-cursor"></span>
+                    We design, build, and launch innovative software solutions that transform businesses and delight
+                    users worldwide.<span class="typed-cursor"></span>
                 </p>
                 <div class="hero-buttons">
                     <a href="#contact" class="btn-primary" role="button">
@@ -2392,7 +177,7 @@
                         <i class="fa-solid fa-play"></i> View Our Work
                     </a>
                 </div>
-                <div class="hero-trust-badges">
+                <!-- <div class="hero-trust-badges">
                     <div class="trust-badge">
                         <span class="trust-badge-value">50+</span>
                         <span class="trust-badge-label">Team Members</span>
@@ -2405,7 +190,7 @@
                         <span class="trust-badge-value">4.9/5</span>
                         <span class="trust-badge-label">Client Reviews</span>
                     </div>
-                </div>
+                </div> -->
             </div>
         </div>
     </section>
@@ -2415,19 +200,19 @@
         <div class="container">
             <div class="stats-grid">
                 <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
-                    <div class="stat-number" data-count="5">0+</div>
+                    <div class="stat-number" data-count="2">0+</div>
                     <div class="stat-label">Years in Business</div>
                 </div>
                 <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
-                    <div class="stat-number" data-count="200">0+</div>
+                    <div class="stat-number" data-count="20">0+</div>
                     <div class="stat-label">Projects Delivered</div>
                 </div>
                 <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
-                    <div class="stat-number" data-count="150">0+</div>
+                    <div class="stat-number" data-count="30">0+</div>
                     <div class="stat-label">Happy Clients</div>
                 </div>
                 <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
-                    <div class="stat-number" data-count="30">0+</div>
+                    <div class="stat-number" data-count="3">0+</div>
                     <div class="stat-label">Countries Served</div>
                 </div>
                 <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
@@ -2435,7 +220,7 @@
                     <div class="stat-label">Client Retention</div>
                 </div>
                 <div class="stat-item" data-aos="fade-up" data-aos-delay="500">
-                    <div class="stat-number" data-count="50">0+</div>
+                    <div class="stat-number" data-count="5">0+</div>
                     <div class="stat-label">Expert Developers</div>
                 </div>
             </div>
@@ -2443,7 +228,7 @@
     </section>
 
     <!-- Marquee Section -->
-    <section class="marquee-section" aria-label="Trusted by companies">
+    <!-- <section class="marquee-section" aria-label="Trusted by companies">
         <div class="marquee-fade-left" aria-hidden="true"></div>
         <div class="marquee-fade-right" aria-hidden="true"></div>
         <div class="marquee-label">Trusted by industry leaders</div>
@@ -2465,7 +250,7 @@
             <span class="marquee-item"><i class="fa-brands fa-airbnb"></i> Airbnb</span>
             <span class="marquee-item"><i class="fa-brands fa-shopify"></i> Shopify</span>
         </div>
-    </section>
+    </section> -->
 
     <!-- About Section -->
     <section id="about" aria-label="About us">
@@ -2475,28 +260,36 @@
                     <span class="section-label"><i class="fa-solid fa-circle"></i> About Logixify Lab</span>
                     <h2 class="section-title">Where Innovation<br>Meets Execution</h2>
                     <p class="section-desc">
-                        Founded in 2020, Logixify Lab is a full-service software development company that partners with startups, enterprises, and scale-ups to build innovative digital products. We combine technical excellence with business strategy to deliver solutions that drive real impact.
+                        Founded in 2025, Logixify Lab is a full-service software development company that partners with
+                        startups, enterprises, and scale-ups to build innovative digital products. We combine technical
+                        excellence with business strategy to deliver solutions that drive real impact.
                     </p>
-                    <p class="section-desc" style="margin-top:16px;">
-                        Our global team of 50+ experts spans 12 countries, operating with a remote-first culture that brings diverse perspectives to every project. We don't just write code — we architect digital experiences that transform businesses.
-                    </p>
+                    <!-- <p class="section-desc" style="margin-top:16px;">
+                        Our global team of 50+ experts spans 12 countries, operating with a remote-first culture that
+                        brings diverse perspectives to every project. We don't just write code — we architect digital
+                        experiences that transform businesses.
+                    </p> -->
                     <div class="about-highlights">
-                        <div class="about-highlight-item"><i class="fa-solid fa-check"></i> Founded in 2020 with a vision for excellence</div>
-                        <div class="about-highlight-item"><i class="fa-solid fa-check"></i> Global team across 12 countries</div>
-                        <div class="about-highlight-item"><i class="fa-solid fa-check"></i> Remote-first culture with agile mindset</div>
-                        <div class="about-highlight-item"><i class="fa-solid fa-check"></i> 100% project success rate</div>
+                        <div class="about-highlight-item"><i class="fa-solid fa-check"></i> Founded in 2025 with a
+                            vision for excellence</div>
+                        <!-- <div class="about-highlight-item"><i class="fa-solid fa-check"></i> Global team across 12
+                            countries</div> -->
+                        <div class="about-highlight-item"><i class="fa-solid fa-check"></i> Remote-first culture with
+                            agile mindset</div>
+                        <div class="about-highlight-item"><i class="fa-solid fa-check"></i> 100% project success rate
+                        </div>
                     </div>
                 </div>
                 <div data-aos="fade-left">
                     <div class="about-stats-grid">
                         <div class="about-stat-card">
                             <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
-                            <div class="stat-value">50+</div>
+                            <div class="stat-value">5+</div>
                             <div class="stat-desc">Expert Developers</div>
                         </div>
                         <div class="about-stat-card">
                             <div class="stat-icon"><i class="fa-solid fa-rocket"></i></div>
-                            <div class="stat-value">200+</div>
+                            <div class="stat-value">20+</div>
                             <div class="stat-desc">Solutions Delivered</div>
                         </div>
                         <div class="about-stat-card">
@@ -2510,9 +303,9 @@
                             <div class="stat-desc">Support Available</div>
                         </div>
                     </div>
-                    <div class="about-image-placeholder" data-aos="fade-up" data-aos-delay="200">
+                    <!-- <div class="about-image-placeholder" data-aos="fade-up" data-aos-delay="200">
                         <i class="fa-solid fa-building"></i>
-                    </div>
+                    </div> -->
                 </div>
             </div>
         </div>
@@ -2524,99 +317,122 @@
             <div style="text-align:center;" data-aos="fade-up">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> What We Do</span>
                 <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Services That Drive Results</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">From concept to launch and beyond, we offer end-to-end software development services tailored to your unique business needs.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">From concept to launch and beyond,
+                    we offer end-to-end software development services tailored to your unique business needs.</p>
             </div>
-            <div class="services-grid">
+            <div class="services-grid" id="services-grid">
                 <div class="service-card" data-aos="fade-up" data-aos-delay="0">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#6C63FF,#4A42CC);"><i class="fa-solid fa-code"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#6C63FF,#4A42CC);"><i
+                            class="fa-solid fa-code"></i></div>
                     <h3>Custom Software Development</h3>
-                    <p>Tailored software solutions built from the ground up to solve your specific business challenges.</p>
+                    <p>Tailored software solutions built from the ground up to solve your specific business challenges.
+                    </p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="50">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#00D4FF,#0099CC);"><i class="fa-solid fa-globe"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#00D4FF,#0099CC);"><i
+                            class="fa-solid fa-globe"></i></div>
                     <h3>Web Application Development</h3>
                     <p>Scalable, performant web applications using modern frameworks and best practices.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#FF6B6B,#CC4444);"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#FF6B6B,#CC4444);"><i
+                            class="fa-solid fa-mobile-screen-button"></i></div>
                     <h3>Mobile App Development</h3>
                     <p>Native and cross-platform mobile apps for iOS and Android that users love.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="150">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#FFB84D,#CC8833);"><i class="fa-solid fa-pen-nib"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#FFB84D,#CC8833);"><i
+                            class="fa-solid fa-pen-nib"></i></div>
                     <h3>UI/UX Design & Research</h3>
                     <p>Human-centered design that transforms complex workflows into intuitive interfaces.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#22c55e,#16a34a);"><i class="fa-solid fa-cart-shopping"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#22c55e,#16a34a);"><i
+                            class="fa-solid fa-cart-shopping"></i></div>
                     <h3>E-Commerce Solutions</h3>
                     <p>High-converting online stores and marketplaces with seamless payment integration.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="250">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#8B83FF,#6C63FF);"><i class="fa-solid fa-cloud"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#8B83FF,#6C63FF);"><i
+                            class="fa-solid fa-cloud"></i></div>
                     <h3>SaaS Platform Development</h3>
                     <p>Multi-tenant SaaS products with subscription management and scalable architecture.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="0">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#e879f9,#a855f7);"><i class="fa-solid fa-brain"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#e879f9,#a855f7);"><i
+                            class="fa-solid fa-brain"></i></div>
                     <h3>AI & Machine Learning</h3>
                     <p>Intelligent solutions powered by ML, NLP, and computer vision technologies.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="50">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#38bdf8,#0284c7);"><i class="fa-solid fa-server"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#38bdf8,#0284c7);"><i
+                            class="fa-solid fa-server"></i></div>
                     <h3>Cloud Infrastructure</h3>
                     <p>AWS, Azure, and GCP architecture design, migration, and optimization services.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#fb923c,#ea580c);"><i class="fa-solid fa-gears"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#fb923c,#ea580c);"><i
+                            class="fa-solid fa-gears"></i></div>
                     <h3>DevOps & CI/CD</h3>
                     <p>Automated pipelines, containerization, and infrastructure as code for rapid delivery.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="150">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#4ade80,#22c55e);"><i class="fa-solid fa-plug"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#4ade80,#22c55e);"><i
+                            class="fa-solid fa-plug"></i></div>
                     <h3>API Development</h3>
                     <p>RESTful and GraphQL APIs with robust documentation and third-party integration.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#f472b6,#ec4899);"><i class="fa-solid fa-diagram-project"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#f472b6,#ec4899);"><i
+                            class="fa-solid fa-diagram-project"></i></div>
                     <h3>ERP & CRM Solutions</h3>
                     <p>Custom enterprise resource planning and customer relationship management systems.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="250">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);"><i class="fa-solid fa-arrows-spin"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);"><i
+                            class="fa-solid fa-arrows-spin"></i></div>
                     <h3>Digital Transformation</h3>
                     <p>Strategic technology modernization to future-proof your business operations.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="0">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#a78bfa,#7c3aed);"><i class="fa-solid fa-rotate"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#a78bfa,#7c3aed);"><i
+                            class="fa-solid fa-rotate"></i></div>
                     <h3>Legacy Modernization</h3>
                     <p>Migrate outdated systems to modern stacks without disrupting business continuity.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="50">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#2dd4bf,#14b8a6);"><i class="fa-solid fa-vial"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#2dd4bf,#14b8a6);"><i
+                            class="fa-solid fa-vial"></i></div>
                     <h3>QA & Testing</h3>
                     <p>Comprehensive testing strategies including automated, manual, and performance testing.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="service-icon" style="background:linear-gradient(135deg,#f87171,#dc2626);"><i class="fa-solid fa-lightbulb"></i></div>
+                    <div class="service-icon" style="background:linear-gradient(135deg,#f87171,#dc2626);"><i
+                            class="fa-solid fa-lightbulb"></i></div>
                     <h3>Product Strategy</h3>
                     <p>MVP development, product roadmapping, and market validation for startups.</p>
                     <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
+            </div>
+            <div class="services-toggle">
+                <button class="services-toggle-btn" type="button" aria-expanded="false" aria-controls="services-grid">
+                    <span class="services-toggle-text">See More Services</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
             </div>
         </div>
     </section>
@@ -2627,133 +443,130 @@
             <div style="text-align:center;" data-aos="fade-up">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> How We Work</span>
                 <h2 class="section-title" style="margin-left:auto;margin-right:auto;">From Idea to Impact</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Our proven 6-step process ensures every project is delivered on time, on budget, and beyond expectations.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Our SDLC-driven 6-step process
+                    ensures
+                    every product is delivered with clarity, quality, and long-term scalability.</p>
             </div>
             <div class="process-timeline">
                 <div class="process-step" data-aos="fade-up" data-aos-delay="0">
-                    <div class="step-number"><span class="num">01</span><span class="step-icon">🔍</span></div>
-                    <h4>Discovery & Research</h4>
-                    <p>Deep-dive into your business goals, users, and market landscape.</p>
+                    <div class="step-number"><span class="num">01</span><span class="step-icon"><i
+                                class="fa-solid fa-magnifying-glass"></i></span></div>
+                    <h4>Requirement Analysis</h4>
+                    <p>Gather business goals, user needs, and project scope to define the right solution.</p>
                 </div>
                 <div class="process-step" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-number"><span class="num">02</span><span class="step-icon">📊</span></div>
-                    <h4>Strategy & Planning</h4>
-                    <p>Define scope, architecture, and a clear roadmap for execution.</p>
+                    <div class="step-number"><span class="num">02</span><span class="step-icon"><i
+                                class="fa-solid fa-pen-ruler"></i></span></div>
+                    <h4>System Design</h4>
+                    <p>Create architecture, workflows, and UI/UX blueprints for a strong foundation.</p>
                 </div>
                 <div class="process-step" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-number"><span class="num">03</span><span class="step-icon">🎨</span></div>
-                    <h4>Design & Prototyping</h4>
-                    <p>Create wireframes, UI designs, and interactive prototypes.</p>
+                    <div class="step-number"><span class="num">03</span><span class="step-icon"><i
+                                class="fa-solid fa-code"></i></span></div>
+                    <h4>Development</h4>
+                    <p>Build features using clean, scalable code with agile collaboration and reviews.</p>
                 </div>
                 <div class="process-step" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-number"><span class="num">04</span><span class="step-icon">💻</span></div>
-                    <h4>Development & Integration</h4>
-                    <p>Agile sprints with clean code, reviews, and continuous integration.</p>
+                    <div class="step-number"><span class="num">04</span><span class="step-icon"><i
+                                class="fa-solid fa-vial"></i></span></div>
+                    <h4>Testing & QA</h4>
+                    <p>Validate performance, security, and usability through automated and manual testing.</p>
                 </div>
                 <div class="process-step" data-aos="fade-up" data-aos-delay="400">
-                    <div class="step-number"><span class="num">05</span><span class="step-icon">🧪</span></div>
-                    <h4>Testing & QA</h4>
-                    <p>Rigorous testing across devices, browsers, and edge cases.</p>
+                    <div class="step-number"><span class="num">05</span><span class="step-icon"><i
+                                class="fa-solid fa-rocket"></i></span></div>
+                    <h4>Deployment</h4>
+                    <p>Release the product smoothly with monitoring, rollouts, and environment readiness.</p>
                 </div>
                 <div class="process-step" data-aos="fade-up" data-aos-delay="500">
-                    <div class="step-number"><span class="num">06</span><span class="step-icon">🚀</span></div>
-                    <h4>Launch & Support</h4>
-                    <p>Smooth deployment, monitoring, and ongoing maintenance.</p>
+                    <div class="step-number"><span class="num">06</span><span class="step-icon"><i
+                                class="fa-solid fa-headset"></i></span></div>
+                    <h4>Support & Maintenance</h4>
+                    <p>Keep the system reliable with updates, optimization, and ongoing support.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Technology Stack -->
-    <section id="technologies" class="tech-section" aria-label="Technology stack">
+    <!-- ===== TECHNOLOGIES ===== -->
+    <section class="section" id="technologies" style="background:var(--card);">
         <div class="container">
-            <div style="text-align:center;" data-aos="fade-up">
-                <span class="section-label"><i class="fa-solid fa-circle"></i> Tech Stack</span>
-                <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Technologies We Master</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">We leverage cutting-edge technologies to build robust, scalable, and future-proof solutions.</p>
+            <div style="text-align:center;margin-bottom:60px;" data-aos="fade-up">
+                <div class="section-label" style="justify-content:center;">Technology Stack</div>
+                <h2 class="section-title">Tools & Technologies<br>We Master</h2>
+                <p class="section-desc" style="margin:0 auto;">We leverage the latest and most reliable technologies to
+                    build
+                    robust, scalable solutions.</p>
             </div>
-            <div class="tech-categories">
-                <div class="tech-category" data-aos="fade-up">
-                    <div class="tech-category-title"><i class="fa-solid fa-palette"></i> Frontend</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-brands fa-react"></i> React</span>
-                        <span class="tech-item"><i class="fa-solid fa-n"></i> Next.js</span>
-                        <span class="tech-item"><i class="fa-brands fa-vuejs"></i> Vue</span>
-                        <span class="tech-item"><i class="fa-brands fa-angular"></i> Angular</span>
-                        <span class="tech-item"><i class="fa-solid fa-fire"></i> Svelte</span>
-                        <span class="tech-item"><i class="fa-solid fa-wind"></i> Tailwind</span>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;" class="tech-layout">
+                <div data-aos="fade-right">
+                    <div class="tech-category-title">Frontend</div>
+                    <div class="tech-grid">
+                        <div class="tech-item"><i class="fab fa-react"></i> React</div>
+                        <div class="tech-item"><i class="fas fa-n"></i> Next.js</div>
+                        <div class="tech-item"><i class="fab fa-vuejs"></i> Vue.js</div>
+                        <div class="tech-item"><i class="fab fa-angular"></i> Angular</div>
+                        <div class="tech-item"><i class="fas fa-fire"></i> Svelte</div>
+                        <div class="tech-item"><i class="fas fa-wind"></i> Tailwind</div>
+                    </div>
+                    <div class="tech-category-title">Backend</div>
+                    <div class="tech-grid">
+                        <div class="tech-item"><i class="fab fa-node-js"></i> Node.js</div>
+                        <div class="tech-item"><i class="fab fa-python"></i> Python</div>
+                        <div class="tech-item"><i class="fab fa-laravel"></i> Laravel</div>
+                        <div class="tech-item"><i class="fab fa-microsoft"></i> .NET Core</div>
+                        <div class="tech-item"><i class="fab fa-java"></i> Spring Boot</div>
+                    </div>
+                    <div class="tech-category-title">Mobile</div>
+                    <div class="tech-grid">
+                        <div class="tech-item"><i class="fab fa-react"></i> React Native</div>
+                        <div class="tech-item"><i class="fas fa-feather-alt"></i> Flutter</div>
+                        <div class="tech-item"><i class="fab fa-apple"></i> Swift</div>
+                        <div class="tech-item"><i class="fas fa-robot"></i> Kotlin</div>
                     </div>
                 </div>
-                <div class="tech-category" data-aos="fade-up" data-aos-delay="50">
-                    <div class="tech-category-title"><i class="fa-solid fa-database"></i> Backend</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-brands fa-node-js"></i> Node.js</span>
-                        <span class="tech-item"><i class="fa-brands fa-python"></i> Python/Django</span>
-                        <span class="tech-item"><i class="fa-brands fa-laravel"></i> Laravel</span>
-                        <span class="tech-item"><i class="fa-solid fa-dot-net"></i> .NET Core</span>
-                        <span class="tech-item"><i class="fa-brands fa-java"></i> Spring Boot</span>
+                <div data-aos="fade-left">
+                    <div class="tech-category-title">Database</div>
+                    <div class="tech-grid">
+                        <div class="tech-item"><i class="fas fa-database"></i> PostgreSQL</div>
+                        <div class="tech-item"><i class="fas fa-leaf"></i> MongoDB</div>
+                        <div class="tech-item"><i class="fas fa-database"></i> MySQL</div>
+                        <div class="tech-item"><i class="fas fa-bolt"></i> Redis</div>
+                        <div class="tech-item"><i class="fas fa-search"></i> Elasticsearch</div>
                     </div>
-                </div>
-                <div class="tech-category" data-aos="fade-up" data-aos-delay="100">
-                    <div class="tech-category-title"><i class="fa-solid fa-mobile-screen"></i> Mobile</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-brands fa-react"></i> React Native</span>
-                        <span class="tech-item"><i class="fa-solid fa-feather"></i> Flutter</span>
-                        <span class="tech-item"><i class="fa-brands fa-swift"></i> Swift</span>
-                        <span class="tech-item"><i class="fa-solid fa-k"></i> Kotlin</span>
+                    <div class="tech-category-title">Cloud & DevOps</div>
+                    <div class="tech-grid">
+                        <div class="tech-item"><i class="fab fa-aws"></i> AWS</div>
+                        <div class="tech-item"><i class="fab fa-microsoft"></i> Azure</div>
+                        <div class="tech-item"><i class="fab fa-google"></i> GCP</div>
+                        <div class="tech-item"><i class="fab fa-docker"></i> Docker</div>
+                        <div class="tech-item"><i class="fas fa-dharmachakra"></i> Kubernetes</div>
+                        <div class="tech-item"><i class="fas fa-cube"></i> Terraform</div>
                     </div>
-                </div>
-                <div class="tech-category" data-aos="fade-up" data-aos-delay="150">
-                    <div class="tech-category-title"><i class="fa-solid fa-hard-drive"></i> Database</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-solid fa-elephant"></i> PostgreSQL</span>
-                        <span class="tech-item"><i class="fa-solid fa-leaf"></i> MongoDB</span>
-                        <span class="tech-item"><i class="fa-solid fa-dolphin"></i> MySQL</span>
-                        <span class="tech-item"><i class="fa-solid fa-bolt"></i> Redis</span>
-                        <span class="tech-item"><i class="fa-solid fa-magnifying-glass"></i> Elasticsearch</span>
-                    </div>
-                </div>
-                <div class="tech-category" data-aos="fade-up" data-aos-delay="200">
-                    <div class="tech-category-title"><i class="fa-solid fa-cloud"></i> Cloud</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-brands fa-aws"></i> AWS</span>
-                        <span class="tech-item"><i class="fa-brands fa-microsoft"></i> Azure</span>
-                        <span class="tech-item"><i class="fa-brands fa-google"></i> GCP</span>
-                        <span class="tech-item"><i class="fa-brands fa-digital-ocean"></i> DigitalOcean</span>
-                    </div>
-                </div>
-                <div class="tech-category" data-aos="fade-up" data-aos-delay="250">
-                    <div class="tech-category-title"><i class="fa-solid fa-infinity"></i> DevOps</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-brands fa-docker"></i> Docker</span>
-                        <span class="tech-item"><i class="fa-solid fa-dharmachakra"></i> Kubernetes</span>
-                        <span class="tech-item"><i class="fa-brands fa-jenkins"></i> Jenkins</span>
-                        <span class="tech-item"><i class="fa-solid fa-cube"></i> Terraform</span>
-                        <span class="tech-item"><i class="fa-brands fa-github"></i> GitHub Actions</span>
-                    </div>
-                </div>
-                <div class="tech-category" data-aos="fade-up" data-aos-delay="300">
-                    <div class="tech-category-title"><i class="fa-solid fa-robot"></i> AI/ML</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-solid fa-brain"></i> TensorFlow</span>
-                        <span class="tech-item"><i class="fa-solid fa-fire-flame-curved"></i> PyTorch</span>
-                        <span class="tech-item"><i class="fa-solid fa-robot"></i> OpenAI</span>
-                        <span class="tech-item"><i class="fa-solid fa-link"></i> LangChain</span>
-                    </div>
-                </div>
-                <div class="tech-category" data-aos="fade-up" data-aos-delay="350">
-                    <div class="tech-category-title"><i class="fa-solid fa-toolbox"></i> Tools</div>
-                    <div class="tech-items">
-                        <span class="tech-item"><i class="fa-brands fa-figma"></i> Figma</span>
-                        <span class="tech-item"><i class="fa-brands fa-jira"></i> Jira</span>
-                        <span class="tech-item"><i class="fa-solid fa-book"></i> Confluence</span>
-                        <span class="tech-item"><i class="fa-brands fa-slack"></i> Slack</span>
-                        <span class="tech-item"><i class="fa-solid fa-n"></i> Notion</span>
+                    <div class="tech-category-title">AI/ML & Tools</div>
+                    <div class="tech-grid">
+                        <div class="tech-item"><i class="fas fa-brain"></i> TensorFlow</div>
+                        <div class="tech-item"><i class="fas fa-fire-alt"></i> PyTorch</div>
+                        <div class="tech-item"><i class="fas fa-robot"></i> OpenAI</div>
+                        <div class="tech-item"><i class="fab fa-figma"></i> Figma</div>
+                        <div class="tech-item"><i class="fab fa-jira"></i> Jira</div>
+                        <div class="tech-item"><i class="fab fa-slack"></i> Slack</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+    <style>
+        .tech-layout {
+            grid-template-columns: 1fr 1fr !important;
+        }
+
+        @media(max-width:768px) {
+            .tech-layout {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
 
     <!-- Portfolio Section -->
     <section id="portfolio" aria-label="Portfolio">
@@ -2761,7 +574,8 @@
             <div style="text-align:center;" data-aos="fade-up">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> Our Work</span>
                 <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Featured Projects</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Explore our portfolio of innovative solutions that have transformed businesses across industries.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Explore our portfolio of innovative
+                    solutions that have transformed businesses across industries.</p>
             </div>
             <div class="portfolio-filters" data-aos="fade-up" data-aos-delay="100">
                 <button class="filter-btn active" data-filter="all">All Projects</button>
@@ -2783,11 +597,14 @@
                     </div>
                     <div class="portfolio-info">
                         <div class="portfolio-tags">
-                            <span class="portfolio-tag" style="background:rgba(108,99,255,0.15);color:var(--primary-light);">FinTech</span>
-                            <span class="portfolio-tag" style="background:rgba(0,212,255,0.15);color:var(--accent);">Web App</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(108,99,255,0.15);color:var(--primary-light);">FinTech</span>
+                            <span class="portfolio-tag" style="background:rgba(0,212,255,0.15);color:var(--accent);">Web
+                                App</span>
                         </div>
                         <h3>FinTech Platform</h3>
-                        <p class="portfolio-desc">Banking solution serving 100K+ users with real-time transactions and analytics.</p>
+                        <p class="portfolio-desc">Banking solution serving 100K+ users with real-time transactions and
+                            analytics.</p>
                         <div class="portfolio-tech"><span>React</span> · <span>Node.js</span> · <span>AWS</span></div>
                     </div>
                 </div>
@@ -2803,12 +620,16 @@
                     </div>
                     <div class="portfolio-info">
                         <div class="portfolio-tags">
-                            <span class="portfolio-tag" style="background:rgba(232,121,249,0.15);color:#e879f9;">AI/ML</span>
-                            <span class="portfolio-tag" style="background:rgba(0,212,255,0.15);color:var(--accent);">Healthcare</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(232,121,249,0.15);color:#e879f9;">AI/ML</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(0,212,255,0.15);color:var(--accent);">Healthcare</span>
                         </div>
                         <h3>AI Health Assistant</h3>
-                        <p class="portfolio-desc">Predictive healthcare analytics platform with 95% diagnostic accuracy.</p>
-                        <div class="portfolio-tech"><span>Python</span> · <span>TensorFlow</span> · <span>GCP</span></div>
+                        <p class="portfolio-desc">Predictive healthcare analytics platform with 95% diagnostic accuracy.
+                        </p>
+                        <div class="portfolio-tech"><span>Python</span> · <span>TensorFlow</span> · <span>GCP</span>
+                        </div>
                     </div>
                 </div>
                 <div class="portfolio-card" data-category="ecommerce" data-aos="fade-up" data-aos-delay="200">
@@ -2823,11 +644,14 @@
                     </div>
                     <div class="portfolio-info">
                         <div class="portfolio-tags">
-                            <span class="portfolio-tag" style="background:rgba(34,197,94,0.15);color:#22c55e;">E-Commerce</span>
-                            <span class="portfolio-tag" style="background:rgba(108,99,255,0.15);color:var(--primary-light);">Marketplace</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(34,197,94,0.15);color:#22c55e;">E-Commerce</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(108,99,255,0.15);color:var(--primary-light);">Marketplace</span>
                         </div>
                         <h3>E-Commerce Marketplace</h3>
-                        <p class="portfolio-desc">Scalable multi-vendor platform processing $2M+ monthly transactions.</p>
+                        <p class="portfolio-desc">Scalable multi-vendor platform processing $2M+ monthly transactions.
+                        </p>
                         <div class="portfolio-tech"><span>Vue</span> · <span>Laravel</span> · <span>MongoDB</span></div>
                     </div>
                 </div>
@@ -2843,12 +667,16 @@
                     </div>
                     <div class="portfolio-info">
                         <div class="portfolio-tags">
-                            <span class="portfolio-tag" style="background:rgba(108,99,255,0.15);color:var(--primary-light);">CRM</span>
-                            <span class="portfolio-tag" style="background:rgba(255,184,77,0.15);color:#FFB84D;">Real Estate</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(108,99,255,0.15);color:var(--primary-light);">CRM</span>
+                            <span class="portfolio-tag" style="background:rgba(255,184,77,0.15);color:#FFB84D;">Real
+                                Estate</span>
                         </div>
                         <h3>Real Estate CRM</h3>
-                        <p class="portfolio-desc">Property management system for 500+ agents with automated workflows.</p>
-                        <div class="portfolio-tech"><span>Next.js</span> · <span>PostgreSQL</span> · <span>Azure</span></div>
+                        <p class="portfolio-desc">Property management system for 500+ agents with automated workflows.
+                        </p>
+                        <div class="portfolio-tech"><span>Next.js</span> · <span>PostgreSQL</span> · <span>Azure</span>
+                        </div>
                     </div>
                 </div>
                 <div class="portfolio-card" data-category="mobile" data-aos="fade-up" data-aos-delay="100">
@@ -2863,8 +691,10 @@
                     </div>
                     <div class="portfolio-info">
                         <div class="portfolio-tags">
-                            <span class="portfolio-tag" style="background:rgba(255,107,107,0.15);color:var(--secondary);">Mobile</span>
-                            <span class="portfolio-tag" style="background:rgba(251,191,36,0.15);color:#fbbf24;">Delivery</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(255,107,107,0.15);color:var(--secondary);">Mobile</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(251,191,36,0.15);color:#fbbf24;">Delivery</span>
                         </div>
                         <h3>Food Delivery App</h3>
                         <p class="portfolio-desc">Cross-platform delivery app with 50K+ downloads and 4.8★ rating.</p>
@@ -2883,12 +713,16 @@
                     </div>
                     <div class="portfolio-info">
                         <div class="portfolio-tags">
-                            <span class="portfolio-tag" style="background:rgba(45,212,191,0.15);color:#2dd4bf;">IoT</span>
-                            <span class="portfolio-tag" style="background:rgba(108,99,255,0.15);color:var(--primary-light);">Dashboard</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(45,212,191,0.15);color:#2dd4bf;">IoT</span>
+                            <span class="portfolio-tag"
+                                style="background:rgba(108,99,255,0.15);color:var(--primary-light);">Dashboard</span>
                         </div>
                         <h3>IoT Dashboard</h3>
-                        <p class="portfolio-desc">Real-time device monitoring for 10K+ IoT sensors across 3 continents.</p>
-                        <div class="portfolio-tech"><span>Angular</span> · <span>Node.js</span> · <span>MQTT</span></div>
+                        <p class="portfolio-desc">Real-time device monitoring for 10K+ IoT sensors across 3 continents.
+                        </p>
+                        <div class="portfolio-tech"><span>Angular</span> · <span>Node.js</span> · <span>MQTT</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -2901,17 +735,18 @@
             <div style="text-align:center;" data-aos="fade-up">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> Why Us</span>
                 <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Why Choose Logixify Lab</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">We go beyond code to deliver exceptional experiences and measurable business outcomes.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">We go beyond code to deliver
+                    exceptional experiences and measurable business outcomes.</p>
             </div>
             <div class="why-grid">
                 <div class="why-card" data-aos="fade-up" data-aos-delay="0">
                     <div class="why-icon">🏆</div>
-                    <h4>5+ Years Excellence</h4>
+                    <h4>2+ Years Excellence</h4>
                     <p>Proven track record of delivering world-class software solutions since 2020.</p>
                 </div>
                 <div class="why-card" data-aos="fade-up" data-aos-delay="50">
                     <div class="why-icon">👨‍💻</div>
-                    <h4>50+ Expert Team</h4>
+                    <h4>5+ Expert Team</h4>
                     <p>Hand-picked engineers, designers, and strategists from top global talent pools.</p>
                 </div>
                 <div class="why-card" data-aos="fade-up" data-aos-delay="100">
@@ -2954,14 +789,19 @@
             <div style="text-align:center;" data-aos="fade-up">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> Testimonials</span>
                 <h2 class="section-title" style="margin-left:auto;margin-right:auto;">What Our Clients Say</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Don't just take our word for it — hear from the businesses we've helped transform.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Don't just take our word for it —
+                    hear from the businesses we've helped transform.</p>
             </div>
             <div class="swiper testimonials-swiper" data-aos="fade-up" data-aos-delay="100">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <p class="testimonial-text">"Logixify Lab transformed our entire digital infrastructure. Their team delivered a complex fintech platform ahead of schedule and the quality exceeded our expectations. Truly world-class engineering."</p>
+                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="testimonial-text">"Logixify Lab transformed our entire digital infrastructure.
+                                Their team delivered a complex fintech platform ahead of schedule and the quality
+                                exceeded our expectations. Truly world-class engineering."</p>
                             <div class="testimonial-author">
                                 <div class="testimonial-avatar">SK</div>
                                 <div>
@@ -2974,8 +814,12 @@
                     </div>
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <p class="testimonial-text">"The AI healthcare platform they built has revolutionized how we diagnose patients. 95% accuracy rate and seamless integration with our existing systems. Incredible work by an incredible team."</p>
+                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="testimonial-text">"The AI healthcare platform they built has revolutionized how we
+                                diagnose patients. 95% accuracy rate and seamless integration with our existing systems.
+                                Incredible work by an incredible team."</p>
                             <div class="testimonial-author">
                                 <div class="testimonial-avatar">MR</div>
                                 <div>
@@ -2988,8 +832,12 @@
                     </div>
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <p class="testimonial-text">"Our e-commerce revenue increased 340% after Logixify Lab rebuilt our platform. Their understanding of UX and conversion optimization is unmatched. Best investment we've made."</p>
+                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="testimonial-text">"Our e-commerce revenue increased 340% after Logixify Lab
+                                rebuilt our platform. Their understanding of UX and conversion optimization is
+                                unmatched. Best investment we've made."</p>
                             <div class="testimonial-author">
                                 <div class="testimonial-avatar">AL</div>
                                 <div>
@@ -3002,36 +850,48 @@
                     </div>
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <p class="testimonial-text">"Working with Logixify Lab felt like having an in-house team. They understood our real estate business deeply and delivered a CRM that our agents absolutely love using daily."</p>
+                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="testimonial-text">"Logixify Lab modernized our 15-year-old legacy system in just 4
+                                months with zero downtime. Their expertise in cloud migration and DevOps is truly
+                                exceptional. Highly recommended."</p>
                             <div class="testimonial-author">
-                                <div class="testimonial-avatar">JP</div>
+                                <div class="testimonial-avatar">DW</div>
                                 <div>
-                                    <div class="testimonial-name">James Parker</div>
-                                    <div class="testimonial-role">VP Operations, PropTech</div>
-                                    <div class="testimonial-company">PropTech Solutions</div>
+                                    <div class="testimonial-name">David Williams</div>
+                                    <div class="testimonial-role">CTO, DataCore</div>
+                                    <div class="testimonial-company">DataCore Systems</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <p class="testimonial-text">"The food delivery app they built achieved 50K downloads in the first month. The cross-platform performance is flawless and their post-launch support has been exceptional."</p>
+                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="testimonial-text">"Logixify Lab modernized our 15-year-old legacy system in just 4
+                                months with zero downtime. Their expertise in cloud migration and DevOps is truly
+                                exceptional. Highly recommended."</p>
                             <div class="testimonial-author">
-                                <div class="testimonial-avatar">RN</div>
+                                <div class="testimonial-avatar">DW</div>
                                 <div>
-                                    <div class="testimonial-name">Rachel Nguyen</div>
-                                    <div class="testimonial-role">CEO, QuickBite</div>
-                                    <div class="testimonial-company">QuickBite App</div>
+                                    <div class="testimonial-name">David Williams</div>
+                                    <div class="testimonial-role">CTO, DataCore</div>
+                                    <div class="testimonial-company">DataCore Systems</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                            <p class="testimonial-text">"Logixify Lab modernized our 15-year-old legacy system in just 4 months with zero downtime. Their expertise in cloud migration and DevOps is truly exceptional. Highly recommended."</p>
+                            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="testimonial-text">"Logixify Lab modernized our 15-year-old legacy system in just 4
+                                months with zero downtime. Their expertise in cloud migration and DevOps is truly
+                                exceptional. Highly recommended."</p>
                             <div class="testimonial-author">
                                 <div class="testimonial-avatar">DW</div>
                                 <div>
@@ -3051,12 +911,13 @@
     </section>
 
     <!-- Pricing -->
-    <section id="pricing" aria-label="Pricing plans">
+    <!-- <section id="pricing" aria-label="Pricing plans">
         <div class="container">
             <div style="text-align:center;" data-aos="fade-up">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> Pricing</span>
                 <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Simple, Transparent Pricing</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Choose the engagement model that fits your project needs. No hidden fees, no surprises.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Choose the engagement model that
+                    fits your project needs. No hidden fees, no surprises.</p>
             </div>
             <div class="pricing-grid">
                 <div class="pricing-card" data-aos="fade-up" data-aos-delay="0">
@@ -3067,7 +928,8 @@
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> 1-2 Dedicated Developers</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> 80 Hours / Month</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> 2-Week Sprint Cycles</div>
-                        <div class="pricing-feature"><i class="fa-solid fa-check"></i> Basic Support (Business Hours)</div>
+                        <div class="pricing-feature"><i class="fa-solid fa-check"></i> Basic Support (Business Hours)
+                        </div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> Weekly Progress Reports</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> Slack Communication</div>
                     </div>
@@ -3081,7 +943,8 @@
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> 3-4 Dedicated Developers</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> 180 Hours / Month</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> 1-Week Sprint Cycles</div>
-                        <div class="pricing-feature"><i class="fa-solid fa-check"></i> Priority Support (Extended Hours)</div>
+                        <div class="pricing-feature"><i class="fa-solid fa-check"></i> Priority Support (Extended Hours)
+                        </div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> QA & Testing Included</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> Daily Standups & Reports</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> UI/UX Design Consultation</div>
@@ -3101,131 +964,129 @@
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> SLA Guarantee (99.9%)</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> Full-Stack QA Team</div>
                         <div class="pricing-feature"><i class="fa-solid fa-check"></i> DevOps & CI/CD Pipeline</div>
-                        <div class="pricing-feature"><i class="fa-solid fa-check"></i> Security Audits & Compliance</div>
+                        <div class="pricing-feature"><i class="fa-solid fa-check"></i> Security Audits & Compliance
+                        </div>
                     </div>
                     <a href="#contact" class="pricing-cta outline">Contact Sales</a>
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
-    <!-- FAQ Section -->
-    <section id="faq" class="faq-section" aria-label="Frequently asked questions">
-        <div class="container">
-            <div style="text-align:center;" data-aos="fade-up">
-                <span class="section-label"><i class="fa-solid fa-circle"></i> FAQ</span>
-                <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Frequently Asked Questions</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Everything you need to know about working with us. Can't find an answer? Contact our team.</p>
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+        <div class="container" style="max-width:800px;">
+            <div style="text-align:center;margin-bottom:60px;" data-aos="fade-up">
+                <div class="section-label" style="justify-content:center;">FAQ</div>
+                <h2 class="section-title">Frequently Asked<br>Questions</h2>
             </div>
-            <div class="faq-categories" data-aos="fade-up" data-aos-delay="50">
-                <button class="faq-cat-btn active" data-cat="all">All</button>
-                <button class="faq-cat-btn" data-cat="general">General</button>
-                <button class="faq-cat-btn" data-cat="process">Process</button>
-                <button class="faq-cat-btn" data-cat="pricing">Pricing</button>
-                <button class="faq-cat-btn" data-cat="technical">Technical</button>
-            </div>
-            <div class="faq-list" data-aos="fade-up" data-aos-delay="100">
-                <div class="faq-item" data-faq-cat="general">
-                    <button class="faq-question" aria-expanded="false">
-                        What types of projects do you specialize in?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>We specialize in custom software development, web and mobile applications, AI/ML solutions, SaaS platforms, e-commerce solutions, ERP/CRM systems, and enterprise digital transformation projects. Our team has experience across 20+ industries including fintech, healthcare, real estate, and logistics.</p>
+            <div data-aos="fade-up" data-aos-delay="100">
+                <div class="faq-item active">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="true">What types of projects do
+                        you
+                        specialize in? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>We specialize in custom software development, web and mobile applications, SaaS platforms,
+                            AI/ML
+                            solutions, e-commerce platforms, and enterprise digital transformation projects. Our team
+                            has experience
+                            across industries including FinTech, Healthcare, E-Commerce, Real Estate, and IoT.</p>
                     </div>
                 </div>
-                <div class="faq-item" data-faq-cat="process">
-                    <button class="faq-question" aria-expanded="false">
-                        How long does it take to build a software product?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>Timeline varies significantly by complexity. An MVP typically takes 8-12 weeks, a full-featured product 3-6 months, and enterprise-grade solutions 6-12 months. During our discovery phase, we provide a detailed timeline and milestone plan tailored to your specific requirements.</p>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="false">How long does it take to
+                        build a
+                        software product? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Timelines vary based on complexity. An MVP typically takes 8-12 weeks, a full product 4-8
+                            months, and
+                            enterprise solutions 6-12 months. We provide detailed timelines during the discovery phase
+                            after
+                            understanding your specific requirements.</p>
                     </div>
                 </div>
-                <div class="faq-item" data-faq-cat="process">
-                    <button class="faq-question" aria-expanded="false">
-                        What is your development process?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>We follow an agile methodology with 6 key phases: Discovery & Research, Strategy & Planning, Design & Prototyping, Development & Integration, Testing & QA, and Launch & Support. We use 1-2 week sprints with daily standups, sprint reviews, and retrospectives for maximum transparency.</p>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="false">What is your development
+                        process?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We follow a 6-step process: Discovery & Research, Strategy & Planning, Design & Prototyping,
+                            Development
+                            & Integration, Testing & QA, and Launch & Support. We use Agile methodology with regular
+                            sprint reviews
+                            and continuous client feedback loops.</p>
                     </div>
                 </div>
-                <div class="faq-item" data-faq-cat="technical">
-                    <button class="faq-question" aria-expanded="false">
-                        How do you ensure quality and security?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>Quality is embedded at every stage: code reviews, automated testing (unit, integration, E2E), manual QA, performance testing, and security audits. We follow OWASP guidelines, implement CI/CD pipelines with automated security scanning, and conduct regular penetration testing on all production systems.</p>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="false">How do you ensure quality
+                        and
+                        security? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>We implement comprehensive QA processes including automated testing, code reviews, security
+                            audits, OWASP
+                            compliance checks, and continuous integration/continuous deployment pipelines. We're ISO
+                            27001 certified
+                            and follow enterprise-grade security standards.</p>
                     </div>
                 </div>
-                <div class="faq-item" data-faq-cat="general">
-                    <button class="faq-question" aria-expanded="false">
-                        Do you sign NDAs?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>Absolutely. We sign NDAs before any project discussion begins. We understand the importance of protecting your intellectual property, business ideas, and sensitive data. Our standard NDA covers all confidential information shared during the engagement.</p>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="false">Do you sign NDAs? <i
+                            class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Yes, we sign NDAs before any project discussion begins. We take confidentiality seriously and
+                            have
+                            standard NDA templates ready, or we can review and sign your organization's NDA template.
+                        </p>
                     </div>
                 </div>
-                <div class="faq-item" data-faq-cat="process">
-                    <button class="faq-question" aria-expanded="false">
-                        What happens after launch?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>Post-launch, we provide a warranty period for bug fixes, then offer flexible maintenance packages including 24/7 monitoring, regular updates, performance optimization, security patches, and feature enhancements. We're committed to the long-term success of your product.</p>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="false">What happens after
+                        launch? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>We provide ongoing maintenance and support including bug fixes, performance monitoring,
+                            security updates,
+                            feature enhancements, and 24/7 technical support based on your chosen plan. We ensure your
+                            product
+                            continues to evolve and perform optimally.</p>
                     </div>
                 </div>
-                <div class="faq-item" data-faq-cat="general">
-                    <button class="faq-question" aria-expanded="false">
-                        Do you offer maintenance services?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>Yes, we offer comprehensive maintenance and support packages. This includes proactive monitoring, incident response, regular updates, database optimization, scaling support, and dedicated support channels. Our maintenance plans start at 20% of the development cost annually.</p>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="false">Do you offer maintenance
+                        services?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We offer flexible maintenance plans including basic support, priority support
+                            with SLA
+                            guarantees, and full managed services with dedicated teams. Maintenance can be included in
+                            your engagement
+                            plan or arranged separately.</p>
                     </div>
                 </div>
-                <div class="faq-item" data-faq-cat="pricing">
-                    <button class="faq-question" aria-expanded="false">
-                        How much does it cost to build software?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>Costs vary based on complexity, features, and timeline. An MVP ranges from $15,000-$40,000, a full product from $50,000-$200,000, and enterprise platforms from $200,000-$500K+. We offer flexible models: fixed-price, time & material, and dedicated teams. Contact us for a detailed estimate.</p>
-                    </div>
-                </div>
-                <div class="faq-item" data-faq-cat="technical">
-                    <button class="faq-question" aria-expanded="false">
-                        What technologies do you work with?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>We work with a comprehensive tech stack including React, Next.js, Vue, Angular, Node.js, Python, Laravel, .NET, React Native, Flutter, PostgreSQL, MongoDB, AWS, Azure, GCP, Docker, Kubernetes, TensorFlow, and more. We recommend the best stack based on your project requirements.</p>
-                    </div>
-                </div>
-                <div class="faq-item" data-faq-cat="pricing">
-                    <button class="faq-question" aria-expanded="false">
-                        Can I scale my team up or down?
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer" role="region">
-                        <p>Yes, our engagement models are designed for flexibility. You can scale your dedicated team up or down with just 2 weeks' notice. This allows you to adjust resources based on project phases, deadlines, and budget requirements without any long-term commitments.</p>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" role="button" aria-expanded="false">How much does it cost to
+                        build
+                        software? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Costs depend on scope and complexity. Our engagement plans start at $3,000/month for starter
+                            projects. We
+                            provide detailed estimates after the discovery phase with transparent, itemized pricing.
+                            There are no
+                            hidden costs — ever.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-
     <!-- Blog Section -->
     <section id="blog" aria-label="Blog">
         <div class="container">
             <div style="text-align:center;" data-aos="fade-up">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> Resources</span>
                 <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Latest Insights</h2>
-                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Stay ahead with our latest articles on technology trends, development best practices, and industry insights.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Stay ahead with our latest articles
+                    on technology trends, development best practices, and industry insights.</p>
             </div>
             <div class="blog-grid">
                 <div class="blog-card" data-aos="fade-up" data-aos-delay="0">
@@ -3236,7 +1097,8 @@
                     <div class="blog-info">
                         <div class="blog-meta"><span>Jan 15, 2026</span><span>8 min read</span></div>
                         <h3>How AI is Reshaping Software Development in 2026</h3>
-                        <p class="blog-excerpt">Explore the latest AI-powered development tools and methodologies that are transforming how teams build software.</p>
+                        <p class="blog-excerpt">Explore the latest AI-powered development tools and methodologies that
+                            are transforming how teams build software.</p>
                         <a href="#" class="blog-read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
@@ -3248,7 +1110,8 @@
                     <div class="blog-info">
                         <div class="blog-meta"><span>Jan 8, 2026</span><span>12 min read</span></div>
                         <h3>How We Built a FinTech Platform Serving 100K+ Users</h3>
-                        <p class="blog-excerpt">A deep dive into the architecture decisions, challenges, and solutions behind our most ambitious fintech project.</p>
+                        <p class="blog-excerpt">A deep dive into the architecture decisions, challenges, and solutions
+                            behind our most ambitious fintech project.</p>
                         <a href="#" class="blog-read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
@@ -3260,7 +1123,8 @@
                     <div class="blog-info">
                         <div class="blog-meta"><span>Dec 28, 2025</span><span>10 min read</span></div>
                         <h3>The Complete Guide to Choosing Your Tech Stack in 2026</h3>
-                        <p class="blog-excerpt">Framework comparison, scalability considerations, and expert recommendations for selecting the right technology stack.</p>
+                        <p class="blog-excerpt">Framework comparison, scalability considerations, and expert
+                            recommendations for selecting the right technology stack.</p>
                         <a href="#" class="blog-read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
@@ -3271,118 +1135,137 @@
     <!-- Contact Section -->
     <section id="contact" class="services-section" aria-label="Contact us">
         <div class="container">
-            <div data-aos="fade-up">
+            <div data-aos="fade-up" style="text-align:center;">
                 <span class="section-label"><i class="fa-solid fa-circle"></i> Get In Touch</span>
                 <h2 class="section-title">Let's Build Something<br>Amazing Together</h2>
-                <p class="section-desc">Ready to start your project? Get in touch and we'll get back to you within 24 hours with a free consultation.</p>
+                <p class="section-desc" style="margin-left:auto;margin-right:auto;">Ready to start your project? Get in touch and we'll get back to you within 24
+                    hours with a free consultation.</p>
             </div>
             <div class="contact-grid">
-                <div data-aos="fade-right">
-                    <div class="contact-info">
-                        <div class="contact-info-item">
+                <div class="contact-info-col" data-aos="fade-right">
+                    <div class="contact-info-grid">
+                        <div class="contact-info-card">
                             <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
-                            <div>
-                                <div class="contact-info-label">Office Address</div>
-                                <div class="contact-info-value">123 Innovation Drive, Suite 400<br>San Francisco, CA 94105</div>
-                            </div>
+                            <div class="contact-info-label">Office Address</div>
+                            <div class="contact-info-value">123 Innovation Drive, Suite 400<br>San Francisco, CA 94105</div>
                         </div>
-                        <div class="contact-info-item">
+                        <div class="contact-info-card">
                             <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
-                            <div>
-                                <div class="contact-info-label">Email Us</div>
-                                <div class="contact-info-value"><a href="mailto:hello@logixifylab.com">hello@logixifylab.com</a></div>
-                            </div>
+                            <div class="contact-info-label">Email Us</div>
+                            <div class="contact-info-value"><a href="mailto:hello@logixifylab.com">hello@logixifylab.com</a></div>
                         </div>
-                        <div class="contact-info-item">
+                        <div class="contact-info-card">
                             <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
-                            <div>
-                                <div class="contact-info-label">Call Us</div>
-                                <div class="contact-info-value"><a href="tel:+15551234567">+1 (555) 123-4567</a></div>
-                            </div>
+                            <div class="contact-info-label">Call Us</div>
+                            <div class="contact-info-value"><a href="tel:+923256480361">+923256480361</a></div>
                         </div>
-                        <div class="contact-info-item">
+                        <div class="contact-info-card">
                             <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
-                            <div>
-                                <div class="contact-info-label">Office Hours</div>
-                                <div class="contact-info-value">Mon — Fri: 9:00 AM — 6:00 PM (PST)</div>
-                            </div>
+                            <div class="contact-info-label">Office Hours</div>
+                            <div class="contact-info-value">Mon - Fri: <br> 1:00 PM — 6:00 PM (PST)</div>
                         </div>
                     </div>
-                    <div class="contact-social">
+                    <!-- <div class="contact-social">
                         <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                         <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                         <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                         <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    </div>
+                    </div> -->
                 </div>
-                <div data-aos="fade-left">
+                <div class="contact-form-col" data-aos="fade-left">
                     <div class="contact-form" id="contactForm">
+                        <div class="form-header">
+                            <h3>Send Us a Message</h3>
+                            <p>Fill out the form and we'll get back to you within 24 hours.</p>
+                        </div>
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="fullName">Full Name *</label>
-                                <input type="text" id="fullName" placeholder="John Doe" required>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="fullName" placeholder="John Doe" required>
+                                </div>
                                 <div class="error-msg">Please enter your full name</div>
                             </div>
                             <div class="form-group">
                                 <label for="email">Email Address *</label>
-                                <input type="email" id="email" placeholder="john@company.com" required>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="email" placeholder="john@company.com" required>
+                                </div>
                                 <div class="error-msg">Please enter a valid email</div>
                             </div>
                         </div>
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="phone">Phone Number</label>
-                                <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone input-icon"></i>
+                                    <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+                                </div>
                             </div>
                             <div class="form-group">
                                 <label for="company">Company Name</label>
-                                <input type="text" id="company" placeholder="Your Company">
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-building input-icon"></i>
+                                    <input type="text" id="company" placeholder="Your Company">
+                                </div>
                             </div>
                         </div>
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="service">Service Interest *</label>
-                                <select id="service" required>
-                                    <option value="" disabled selected>Select a service</option>
-                                    <option value="custom-software">Custom Software Development</option>
-                                    <option value="web-app">Web Application Development</option>
-                                    <option value="mobile-app">Mobile App Development</option>
-                                    <option value="ui-ux">UI/UX Design</option>
-                                    <option value="ecommerce">E-Commerce Solutions</option>
-                                    <option value="saas">SaaS Platform</option>
-                                    <option value="ai-ml">AI & Machine Learning</option>
-                                    <option value="cloud">Cloud Infrastructure</option>
-                                    <option value="devops">DevOps & CI/CD</option>
-                                    <option value="api">API Development</option>
-                                    <option value="erp-crm">ERP & CRM</option>
-                                    <option value="digital-transform">Digital Transformation</option>
-                                    <option value="other">Other</option>
-                                </select>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-layer-group input-icon"></i>
+                                    <select id="service" required>
+                                        <option value="" disabled selected>Select a service</option>
+                                        <option value="custom-software">Custom Software Development</option>
+                                        <option value="web-app">Web Application Development</option>
+                                        <option value="mobile-app">Mobile App Development</option>
+                                        <option value="ui-ux">UI/UX Design</option>
+                                        <option value="ecommerce">E-Commerce Solutions</option>
+                                        <option value="saas">SaaS Platform</option>
+                                        <option value="ai-ml">AI & Machine Learning</option>
+                                        <option value="cloud">Cloud Infrastructure</option>
+                                        <option value="devops">DevOps & CI/CD</option>
+                                        <option value="api">API Development</option>
+                                        <option value="erp-crm">ERP & CRM</option>
+                                        <option value="digital-transform">Digital Transformation</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
                                 <div class="error-msg">Please select a service</div>
                             </div>
                             <div class="form-group">
                                 <label for="budget">Budget Range</label>
-                                <select id="budget">
-                                    <option value="" disabled selected>Select budget range</option>
-                                    <option value="10k-25k">$10,000 — $25,000</option>
-                                    <option value="25k-50k">$25,000 — $50,000</option>
-                                    <option value="50k-100k">$50,000 — $100,000</option>
-                                    <option value="100k-250k">$100,000 — $250,000</option>
-                                    <option value="250k+">$250,000+</option>
-                                    <option value="unsure">Not Sure Yet</option>
-                                </select>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-dollar-sign input-icon"></i>
+                                    <select id="budget">
+                                        <option value="" disabled selected>Select budget range</option>
+                                        <option value="10k-25k">$10,000 — $25,000</option>
+                                        <option value="25k-50k">$25,000 — $50,000</option>
+                                        <option value="50k-100k">$50,000 — $100,000</option>
+                                        <option value="100k-250k">$100,000 — $250,000</option>
+                                        <option value="250k+">$250,000+</option>
+                                        <option value="unsure">Not Sure Yet</option>
+                                    </select>
+                                </div>
                             </div>
                         </div>
                         <div class="form-group">
                             <label for="message">Project Details *</label>
-                            <textarea id="message" placeholder="Tell us about your project, goals, and timeline..." required></textarea>
+                            <div class="input-wrapper textarea-wrapper">
+                                <i class="fa-solid fa-pen input-icon textarea-icon"></i>
+                                <textarea id="message" placeholder="Tell us about your project, goals, and timeline..." required></textarea>
+                            </div>
                             <div class="error-msg">Please describe your project</div>
                         </div>
                         <button type="button" class="form-submit" id="submitBtn">
                             Send Message <i class="fa-solid fa-paper-plane"></i>
                         </button>
-                        <p class="form-note"><i class="fa-solid fa-shield-halved" style="margin-right:4px;"></i> We'll respond within 24 hours. Your information is secure and will never be shared.</p>
+                        <p class="form-note"><i class="fa-solid fa-shield-halved" style="margin-right:4px;"></i> We'll
+                            respond within 24 hours. Your information is secure and will never be shared.</p>
                     </div>
                     <div class="form-success" id="formSuccess">
                         <i class="fa-solid fa-circle-check"></i>
@@ -3395,11 +1278,12 @@
     </section>
 
     <!-- Newsletter -->
-    <section class="newsletter-section" aria-label="Newsletter">
+    <!-- <section class="newsletter-section" aria-label="Newsletter">
         <div class="container">
             <div class="newsletter-inner" data-aos="fade-up">
                 <h2>Stay Updated</h2>
-                <p>Get the latest insights on technology, development trends, and Logixify Lab news delivered to your inbox.</p>
+                <p>Get the latest insights on technology, development trends, and Logixify Lab news delivered to your
+                    inbox.</p>
                 <form class="newsletter-form" id="newsletterForm">
                     <input type="email" placeholder="Enter your email" required aria-label="Email address">
                     <button type="submit">Subscribe</button>
@@ -3407,7 +1291,7 @@
                 <p class="newsletter-spam">No spam, unsubscribe anytime. We respect your privacy.</p>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- Footer -->
     <footer class="footer" role="contentinfo">
@@ -3415,10 +1299,12 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="#home" class="nav-logo">
-                        <div class="logo-icon"><i class="fa-solid fa-code"></i></div>
+                        <!-- <div class="logo-icon"><i class="fa-solid fa-code"></i></div> -->
+                        <div class="logo-icon"><img src="Images/logo.jpeg" alt="logo" style="border-radius: 50%;"></div>
                         <span>Logixify</span><span>Lab</span>
                     </a>
-                    <p>A full-service software development company building innovative digital products that transform businesses worldwide.</p>
+                    <p>A full-service software development company building innovative digital products that transform
+                        businesses worldwide.</p>
                     <div class="footer-social">
                         <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                         <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
@@ -3453,22 +1339,23 @@
                     <a href="#">Sitemap</a>
                     <a href="#">Cookie Policy</a>
                 </div>
-                <div class="footer-col">
+                <!-- <div class="footer-col">
                     <h4>Newsletter</h4>
                     <div class="footer-newsletter">
                         <input type="email" placeholder="Your email" aria-label="Email for newsletter">
                         <button type="button">Subscribe</button>
                     </div>
-                    <p style="font-size:0.75rem;color:var(--text-muted);margin-top:12px;">Get monthly updates on tech trends and company news.</p>
-                </div>
+                    <p style="font-size:0.75rem;color:var(--text-muted);margin-top:12px;">Get monthly updates on tech
+                        trends and company news.</p>
+                </div> -->
             </div>
             <div class="footer-bottom">
                 <span>© 2026 Logixify Lab. All rights reserved.</span>
-                <div class="footer-bottom-links">
+                <!-- <div class="footer-bottom-links">
                     <a href="#">Privacy</a>
                     <a href="#">Terms</a>
                     <a href="#">Cookies</a>
-                </div>
+                </div> -->
             </div>
         </div>
     </footer>
@@ -3480,7 +1367,9 @@
 
     <!-- Chat Bubble -->
     <div class="chat-bubble" aria-label="Open live chat" role="button" tabindex="0">
-        <i class="fa-solid fa-comments"></i>
+        <a href="http://wa.me/923226858721" target="_blank" rel="noopener noreferrer">
+            <i class="fa fa-whatsapp" style="font-size:34px;color:white"></i>
+        </a>
     </div>
 
     <!-- Certified Badge -->
@@ -3493,360 +1382,10 @@
     <!-- Swiper.js -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
 
-    <script>
-        /* ===================== PRELOADER ===================== */
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                document.getElementById('preloader').classList.add('hidden');
-                document.body.style.overflow = '';
-                AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 80 });
-            }, 2500);
-        });
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-        /* ===================== NAVBAR SCROLL ===================== */
-        const navbar = document.querySelector('.navbar');
-        let lastScroll = 0;
-        window.addEventListener('scroll', () => {
-            const currentScroll = window.pageYOffset;
-            if (currentScroll > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-            lastScroll = currentScroll;
-        });
-
-        /* ===================== HAMBURGER ===================== */
-        const hamburger = document.querySelector('.hamburger');
-        const mobileDrawer = document.querySelector('.mobile-drawer');
-        const mobileOverlay = document.querySelector('.mobile-overlay');
-
-        function toggleMenu() {
-            hamburger.classList.toggle('active');
-            mobileDrawer.classList.toggle('open');
-            mobileOverlay.classList.toggle('open');
-            hamburger.setAttribute('aria-expanded', hamburger.classList.contains('active'));
-            document.body.style.overflow = hamburger.classList.contains('active') ? 'hidden' : '';
-        }
-
-        hamburger.addEventListener('click', toggleMenu);
-        mobileOverlay.addEventListener('click', toggleMenu);
-
-        document.querySelectorAll('.mobile-drawer a').forEach(link => {
-            link.addEventListener('click', () => {
-                if (mobileDrawer.classList.contains('open')) toggleMenu();
-            });
-        });
-
-        /* ===================== CUSTOM CURSOR ===================== */
-        const cursorDot = document.querySelector('.cursor-dot');
-        const cursorRing = document.querySelector('.cursor-ring');
-
-        if (window.innerWidth > 1024) {
-            document.addEventListener('mousemove', (e) => {
-                cursorDot.style.transform = `translate(${e.clientX - 4}px, ${e.clientY - 4}px)`;
-                cursorRing.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`;
-            });
-
-            document.querySelectorAll('a, button, .service-card, .portfolio-card, .blog-card, .pricing-card, .why-card, .about-stat-card')
-                .forEach(el => {
-                    el.addEventListener('mouseenter', () => cursorRing.classList.add('hover'));
-                    el.addEventListener('mouseleave', () => cursorRing.classList.remove('hover'));
-                });
-        }
-
-        /* ===================== PARTICLES ===================== */
-        (function initParticles() {
-            const canvas = document.getElementById('particles-canvas');
-            const ctx = canvas.getContext('2d');
-            let width, height, particles = [];
-            const count = 80;
-
-            function resize() {
-                width = canvas.width = window.innerWidth;
-                height = canvas.height = window.innerHeight;
-            }
-            window.addEventListener('resize', resize);
-            resize();
-
-            class Particle {
-                constructor() { this.reset(); }
-                reset() {
-                    this.x = Math.random() * width;
-                    this.y = Math.random() * height;
-                    this.size = Math.random() * 2 + 0.5;
-                    this.speedX = (Math.random() - 0.5) * 0.3;
-                    this.speedY = (Math.random() - 0.5) * 0.3;
-                    this.opacity = Math.random() * 0.5 + 0.1;
-                }
-                update() {
-                    this.x += this.speedX;
-                    this.y += this.speedY;
-                    if (this.x < 0 || this.x > width || this.y < 0 || this.y > height) this.reset();
-                }
-                draw() {
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                    ctx.fillStyle = `rgba(108, 99, 255, ${this.opacity})`;
-                    ctx.fill();
-                }
-            }
-
-            for (let i = 0; i < count; i++) particles.push(new Particle());
-
-            function drawLines() {
-                for (let i = 0; i < particles.length; i++) {
-                    for (let j = i + 1; j < particles.length; j++) {
-                        const dx = particles[i].x - particles[j].x;
-                        const dy = particles[i].y - particles[j].y;
-                        const dist = Math.sqrt(dx * dx + dy * dy);
-                        if (dist < 150) {
-                            ctx.beginPath();
-                            ctx.moveTo(particles[i].x, particles[i].y);
-                            ctx.lineTo(particles[j].x, particles[j].y);
-                            ctx.strokeStyle = `rgba(108, 99, 255, ${0.08 * (1 - dist / 150)})`;
-                            ctx.lineWidth = 0.5;
-                            ctx.stroke();
-                        }
-                    }
-                }
-            }
-
-            function animate() {
-                ctx.clearRect(0, 0, width, height);
-                particles.forEach(p => { p.update();
-                    p.draw(); });
-                drawLines();
-                requestAnimationFrame(animate);
-            }
-            animate();
-        })();
-
-        /* ===================== STAT COUNTER ===================== */
-        document.querySelectorAll('.stat-number').forEach(el => {
-            const target = parseInt(el.getAttribute('data-count')) || 0;
-            const isPercent = el.textContent.includes('%');
-            let current = 0;
-            const increment = Math.ceil(target / 40);
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const interval = setInterval(() => {
-                            current += increment;
-                            if (current >= target) {
-                                current = target;
-                                clearInterval(interval);
-                            }
-                            el.textContent = current + (isPercent ? '%' : '+');
-                        }, 30);
-                        observer.unobserve(el);
-                    }
-                });
-            }, { threshold: 0.3 });
-            observer.observe(el);
-        });
-
-        /* ===================== TYPED CURSOR ===================== */
-        const cursorElement = document.querySelector('.typed-cursor');
-        if (cursorElement) {
-            const texts = ['Web Apps', 'Mobile Apps', 'AI Solutions', 'SaaS Platforms', 'Cloud Systems'];
-            let idx = 0,
-                charIdx = 0,
-                isDeleting = false;
-            let currentText = '';
-
-            function typeEffect() {
-                const fullText = texts[idx];
-                if (!isDeleting) {
-                    currentText = fullText.substring(0, charIdx + 1);
-                    charIdx++;
-                    if (charIdx === fullText.length) {
-                        isDeleting = true;
-                        setTimeout(typeEffect, 2500);
-                        return;
-                    }
-                } else {
-                    currentText = fullText.substring(0, charIdx - 1);
-                    charIdx--;
-                    if (charIdx === 0) {
-                        isDeleting = false;
-                        idx = (idx + 1) % texts.length;
-                        setTimeout(typeEffect, 500);
-                        return;
-                    }
-                }
-                cursorElement.textContent = currentText + '|';
-                setTimeout(typeEffect, isDeleting ? 50 : 100);
-            }
-            setTimeout(typeEffect, 1000);
-        }
-
-        /* ===================== SWIPER ===================== */
-        new Swiper('.testimonials-swiper', {
-            slidesPerView: 1,
-            spaceBetween: 24,
-            loop: true,
-            autoplay: { delay: 5000, disableOnInteraction: true },
-            pagination: { el: '.swiper-pagination', clickable: true },
-            navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
-            breakpoints: {
-                768: { slidesPerView: 2 },
-                1024: { slidesPerView: 3 }
-            }
-        });
-
-        /* ===================== PORTFOLIO FILTERS ===================== */
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const portfolioCards = document.querySelectorAll('.portfolio-card');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                const filter = btn.dataset.filter;
-                portfolioCards.forEach(card => {
-                    const categories = card.dataset.category.split(' ');
-                    if (filter === 'all' || categories.includes(filter)) {
-                        card.style.display = 'block';
-                        card.style.animation = 'fadeIn 0.4s ease';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-            });
-        });
-
-        /* ===================== FAQ ===================== */
-        const faqItems = document.querySelectorAll('.faq-item');
-        faqItems.forEach(item => {
-            const question = item.querySelector('.faq-question');
-            question.addEventListener('click', () => {
-                const isOpen = item.classList.contains('open');
-                faqItems.forEach(i => i.classList.remove('open'));
-                if (!isOpen) item.classList.add('open');
-            });
-        });
-
-        const faqCatBtns = document.querySelectorAll('.faq-cat-btn');
-        faqCatBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                faqCatBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                const cat = btn.dataset.cat;
-                faqItems.forEach(item => {
-                    if (cat === 'all' || item.dataset.faqCat === cat) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        });
-
-        /* ===================== CONTACT FORM ===================== */
-        const submitBtn = document.getElementById('submitBtn');
-        const form = document.getElementById('contactForm');
-        const success = document.getElementById('formSuccess');
-
-        function validateField(input) {
-            const group = input.closest('.form-group');
-            if (input.hasAttribute('required') && !input.value.trim()) {
-                group.classList.add('error');
-                return false;
-            }
-            if (input.type === 'email' && input.value.trim()) {
-                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                if (!emailRegex.test(input.value.trim())) {
-                    group.classList.add('error');
-                    return false;
-                }
-            }
-            group.classList.remove('error');
-            return true;
-        }
-
-        submitBtn.addEventListener('click', () => {
-            const inputs = form.querySelectorAll('input, select, textarea');
-            let isValid = true;
-            inputs.forEach(input => {
-                if (!validateField(input)) isValid = false;
-            });
-
-            if (isValid) {
-                form.style.display = 'none';
-                success.classList.add('show');
-            } else {
-                inputs.forEach(input => {
-                    input.addEventListener('input', () => validateField(input));
-                    input.addEventListener('change', () => validateField(input));
-                });
-            }
-        });
-
-        /* ===================== SCROLL TO TOP ===================== */
-        const scrollBtn = document.getElementById('scrollTopBtn');
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > 400) {
-                scrollBtn.classList.add('visible');
-            } else {
-                scrollBtn.classList.remove('visible');
-            }
-        });
-        scrollBtn.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        /* ===================== CERTIFIED BADGE ===================== */
-        const badge = document.getElementById('certifiedBadge');
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > 800) {
-                badge.classList.add('visible');
-            } else {
-                badge.classList.remove('visible');
-            }
-        });
-
-        /* ===================== NEWSLETTER ===================== */
-        document.getElementById('newsletterForm').addEventListener('submit', (e) => {
-            e.preventDefault();
-            const input = e.target.querySelector('input');
-            if (input.value.trim()) {
-                alert('Thank you for subscribing! 🎉');
-                input.value = '';
-            }
-        });
-
-        /* ===================== SMOOTH SCROLL ===================== */
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
-                const target = document.querySelector(targetId);
-                if (target) {
-                    e.preventDefault();
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
-        });
-
-        /* ===================== RIPPLE EFFECT ===================== */
-        document.querySelectorAll('.btn-primary').forEach(btn => {
-            btn.addEventListener('click', function(e) {
-                const rect = this.getBoundingClientRect();
-                const ripple = document.createElement('span');
-                ripple.classList.add('ripple');
-                const size = Math.max(rect.width, rect.height);
-                ripple.style.width = ripple.style.height = size + 'px';
-                ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
-                ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
-                this.appendChild(ripple);
-                setTimeout(() => ripple.remove(), 600);
-            });
-        });
-
-        console.log('🚀 Logixify Lab — Premium Software Development Agency');
-        console.log('💡 Built with ❤️ by Logixify Lab Team');
-    </script>
+    <script src="script.js"></script>
 </body>
+
 </html>

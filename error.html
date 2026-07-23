@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Page Not Found — Logixify Lab</title>
+    <meta name="description" content="Oops! The page you're looking for doesn't exist. Return to Logixify Lab and explore our premium software development services." />
+    <meta name="keywords" content="404, page not found, error, logixify lab" />
+    <link rel="canonical" href="https://logixifylab.com/error" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Page Not Found — Logixify Lab" />
+    <meta property="og:description" content="Oops! The page you're looking for doesn't exist. Return to Logixify Lab and explore our premium software development services." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://logixifylab.com/error" />
+    <meta property="og:image" content="https://logixifylab.com/og-image.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Page Not Found — Logixify Lab" />
+    <meta name="twitter:description" content="Oops! The page you're looking for doesn't exist. Return to Logixify Lab." />
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="shortcut icon" href="./Images/logo.jpeg" type="image/jpeg">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- AOS.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" />
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Logixify Lab",
+            "url": "https://logixifylab.com",
+            "logo": "https://logixifylab.com/logo.png",
+            "description": "Premium Software Development Agency",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+1-555-123-4567",
+                "contactType": "sales",
+                "email": "hello@logixifylab.com"
+            },
+            "sameAs": [
+                "https://linkedin.com/company/logixifylab",
+                "https://github.com/logixifylab",
+                "https://twitter.com/logixifylab"
+            ]
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ===================== ERROR PAGE SPECIFIC STYLES ===================== */
+
+        .error-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 140px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .error-bg-shapes {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .error-shape {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.05;
+        }
+
+        .error-shape-1 {
+            width: 500px;
+            height: 500px;
+            background: var(--primary);
+            top: -150px;
+            left: -150px;
+            animation: floatError 18s ease-in-out infinite;
+        }
+
+        .error-shape-2 {
+            width: 400px;
+            height: 400px;
+            background: var(--accent);
+            bottom: -100px;
+            right: -100px;
+            animation: floatError 14s ease-in-out infinite reverse;
+        }
+
+        .error-shape-3 {
+            width: 250px;
+            height: 250px;
+            background: var(--secondary);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: floatError 20s ease-in-out infinite;
+        }
+
+        @keyframes floatError {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            25% { transform: translate(25px, -25px) scale(1.05); }
+            50% { transform: translate(-15px, 15px) scale(0.95); }
+            75% { transform: translate(10px, -10px) scale(1.02); }
+        }
+
+        .error-grid-pattern {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+        }
+
+        .error-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 720px;
+            padding: 0 24px;
+        }
+
+        .error-code {
+            font-family: var(--font-heading);
+            font-size: clamp(6rem, 15vw, 12rem);
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: -0.05em;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .error-code::after {
+            content: '404';
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            font-size: inherit;
+            font-weight: inherit;
+            color: rgba(16, 185, 129, 0.08);
+            -webkit-text-fill-color: rgba(16, 185, 129, 0.08);
+            z-index: -1;
+            animation: errorGlitch 3s ease-in-out infinite;
+        }
+
+        @keyframes errorGlitch {
+            0%, 90%, 100% { transform: translate(0); }
+            92% { transform: translate(-3px, 2px); }
+            94% { transform: translate(3px, -1px); }
+            96% { transform: translate(-2px, -2px); }
+            98% { transform: translate(2px, 1px); }
+        }
+
+        .error-subtitle {
+            font-family: var(--font-heading);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+
+        .error-desc {
+            font-size: 1.0625rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            max-width: 520px;
+            margin: 0 auto 40px;
+            font-weight: 300;
+        }
+
+        .error-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .error-actions .btn-primary,
+        .error-actions .btn-outline {
+            min-width: 180px;
+            justify-content: center;
+        }
+
+        .error-help-links {
+            display: flex;
+            gap: 32px;
+            justify-content: center;
+            margin-top: 48px;
+            flex-wrap: wrap;
+        }
+
+        .error-help-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 24px;
+            border-radius: 16px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .error-help-link:hover {
+            border-color: rgba(16, 185, 129, 0.3);
+            color: var(--text-primary);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(16, 185, 129, 0.08);
+        }
+
+        .error-help-link i {
+            color: var(--primary-light);
+            font-size: 1rem;
+        }
+
+        /* Override navbar for error page - only home link */
+        .error-nav .nav-links a {
+            color: var(--text-primary);
+        }
+
+        .error-nav .nav-links a::after {
+            width: 100%;
+        }
+
+        @media (max-width: 600px) {
+            .error-section {
+                padding: 120px 0 60px;
+            }
+            .error-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            .error-actions .btn-primary,
+            .error-actions .btn-outline {
+                width: 100%;
+                max-width: 300px;
+            }
+            .error-help-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+            .error-help-link {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader" role="status" aria-label="Loading">
+        <div class="preloader-logo"><span>Logixify</span><span>Lab</span></div>
+        <div class="preloader-bar-track">
+            <div class="preloader-bar-fill"></div>
+        </div>
+        <div class="preloader-text">Loading experience</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <!-- Particles Canvas -->
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar error-nav" role="navigation" aria-label="Main navigation">
+        <div class="container navbar-inner">
+            <div style="display:flex;align-items:center;">
+                <a href="index.html" class="nav-logo" aria-label="Logixify Lab Home">
+                    <div class="logo-icon"><img src="Images/logo.jpeg" alt="logo" style="border-radius: 50%;"></div>
+                    <span>Logixify</span><span>Lab</span>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <a href="index.html#contact" class="nav-cta nav-cta-desktop">Start a Project</a>
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-overlay" aria-hidden="true"></div>
+    <div class="mobile-drawer" role="dialog" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#contact" class="nav-cta">Start a Project</a>
+    </div>
+
+    <!-- Error Section -->
+    <section class="error-section" id="error">
+        <div class="error-bg-shapes" aria-hidden="true">
+            <div class="error-shape error-shape-1"></div>
+            <div class="error-shape error-shape-2"></div>
+            <div class="error-shape error-shape-3"></div>
+            <div class="error-grid-pattern"></div>
+        </div>
+        <div class="error-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="error-code" aria-label="404">404</div>
+            <h1 class="error-subtitle">Page Not Found</h1>
+            <p class="error-desc">
+                Oops! It seems the page you're looking for has wandered off into the digital void.
+                Let's get you back on track.
+            </p>
+            <div class="error-actions">
+                <a href="index.html" class="btn-primary" role="button">
+                    <i class="fa-solid fa-house"></i> Go Home
+                </a>
+                <a href="index.html#contact" class="btn-outline" role="button">
+                    <i class="fa-solid fa-envelope"></i> Contact Us
+                </a>
+            </div>
+            <div class="error-help-links">
+                <a href="index.html#services" class="error-help-link">
+                    <i class="fa-solid fa-code"></i> Our Services
+                </a>
+                <a href="index.html#portfolio" class="error-help-link">
+                    <i class="fa-solid fa-briefcase"></i> Our Work
+                </a>
+                <a href="index.html#blog" class="error-help-link">
+                    <i class="fa-solid fa-newspaper"></i> Latest Insights
+                </a>
+                <a href="index.html#faq" class="error-help-link">
+                    <i class="fa-solid fa-circle-question"></i> FAQ
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <div class="logo-icon"><img src="Images/logo.jpeg" alt="logo" style="border-radius: 50%;"></div>
+                        <span>Logixify</span><span>Lab</span>
+                    </a>
+                    <p>A full-service software development company building innovative digital products that transform
+                        businesses worldwide.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="index.html#services">Custom Software</a>
+                    <a href="index.html#services">Web Development</a>
+                    <a href="index.html#services">Mobile Apps</a>
+                    <a href="index.html#services">UI/UX Design</a>
+                    <a href="index.html#services">AI & ML Solutions</a>
+                    <a href="index.html#services">Cloud Architecture</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="index.html#about">About Us</a>
+                    <a href="index.html#portfolio">Portfolio</a>
+                    <a href="#">Careers</a>
+                    <a href="index.html#blog">Blog</a>
+                    <a href="index.html#contact">Contact</a>
+                    <a href="#">Partners</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="index.html#faq">FAQ</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Logixify Lab. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" aria-label="Scroll to top" id="scrollTopBtn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Chat Bubble -->
+    <div class="chat-bubble" aria-label="Open live chat" role="button" tabindex="0">
+        <a href="http://wa.me/923226858721" target="_blank" rel="noopener noreferrer">
+            <i class="fa fa-whatsapp" style="font-size:34px;color:white"></i>
+        </a>
+    </div>
+
+    <!-- Certified Badge -->
+    <div class="certified-badge" id="certifiedBadge">
+        <i class="fa-solid fa-certificate"></i> ISO 27001 Certified
+    </div>
+
+    <!-- Scripts -->
+    <!-- AOS.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Swiper.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script src="script.js"></script>
+
+    <!-- Inline error page overrides for scripts -->
+    <script>
+        // Override/disable newsletter form since it doesn't exist on this page
+        // The script.js will try to attach to #newsletterForm which doesn't exist - that's fine, it won't error.
+
+        // Override smooth scroll for external page links
+        document.querySelectorAll('a[href^="index.html"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                // If it has a hash, let the browser handle navigation naturally
+                // If it's plain index.html, just navigate
+                if (href === 'index.html') return; // Let browser handle
+            });
+        });
+
+        // Adjust AOS initialization timing for error page
+        const originalLoad = window.onload;
+        window.addEventListener('load', () => {
+            // AOS is already initialized by script.js after preloader.
+            // Just ensure the error content animates in.
+        });
+    </script>
+
+</body>
+
+</html>
+
